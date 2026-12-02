@@ -1,2 +1,4 @@
 # project_aaras
-B.Tech FInal Year Project 
+B.Tech Final Year Project 
+AI - Assisted Retail Analytics and Decision Support System
+
