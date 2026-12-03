@@ -1,0 +1,201 @@
+﻿StockCode,Description,Category,UnitPrice,CostPrice,Supplier
+P00001,Classic Christmas Ornament 001,Seasonal,55.94,24.65,SUP005
+P00002,Handmade Christmas Ornament 002,Seasonal,55.87,30.83,SUP019
+P00003,Classic Keyring 003,Accessories,8.16,3.56,SUP020
+P00004,Floral Vase 004,Home Decor,54.06,32.95,SUP014
+P00005,Festive Cutlery Set 005,Kitchen,21.77,14.62,SUP025
+P00006,Rustic Cutlery Set 006,Kitchen,21.74,9.34,SUP025
+P00007,Modern Notebook 007,Stationery,29.27,14.13,SUP012
+P00008,Classic Gift Box 008,Toys & Gifts,55.07,30.2,SUP013
+P00009,Bright Vase 009,Home Decor,62.42,36.13,SUP012
+P00010,Premium Soft Toy 010,Toys & Gifts,6.38,3.79,SUP025
+P00011,Floral Notebook 011,Stationery,65.15,31.97,SUP015
+P00012,Vintage Party Banner 012,Seasonal,28.55,12.21,SUP009
+P00013,Festive Christmas Ornament 013,Seasonal,48.08,26.33,SUP008
+P00014,Elegant Cutlery Set 014,Kitchen,21.16,14.65,SUP023
+P00015,Handmade Soft Toy 015,Toys & Gifts,25.17,15.96,SUP002
+P00016,Rustic Mug 016,Kitchen,30.84,11.55,SUP019
+P00017,Floral Party Banner 017,Seasonal,49.59,24.62,SUP021
+P00018,Bright Tote Bag 018,Accessories,11.55,7.23,SUP018
+P00019,Elegant Gift Wrap 019,Stationery,67.46,33.58,SUP008
+P00020,Colourful Apron 020,Kitchen,7.95,2.92,SUP004
+P00021,Handmade Tea Towel 021,Kitchen,32.38,12.09,SUP013
+P00022,Minimal Mini Game 022,Toys & Gifts,19.79,10.98,SUP001
+P00023,Handmade Christmas Ornament 023,Seasonal,66.5,41.75,SUP025
+P00024,Modern Party Banner 024,Seasonal,22.9,9.36,SUP001
+P00025,Minimal Party Banner 025,Seasonal,57.44,30.89,SUP004
+P00026,Handmade Party Banner 026,Seasonal,38.69,16.39,SUP012
+P00027,Minimal Apron 027,Kitchen,68.99,39.44,SUP016
+P00028,Rustic Cushion 028,Home Decor,66.06,43.45,SUP010
+P00029,Floral Mug 029,Kitchen,66.0,46.22,SUP003
+P00030,Modern LED Lights 030,Seasonal,73.38,40.15,SUP005
+P00031,Minimal Cutlery Set 031,Kitchen,13.43,7.32,SUP020
+P00032,Minimal Tote Bag 032,Accessories,56.95,34.47,SUP023
+P00033,Handmade Calendar 033,Stationery,49.18,25.18,SUP017
+P00034,Floral Keyring 034,Accessories,17.82,8.47,SUP019
+P00035,Festive Soft Toy 035,Toys & Gifts,17.49,6.58,SUP021
+P00036,Modern Wall Art 036,Home Decor,68.02,45.44,SUP003
+P00037,Bright Soft Toy 037,Toys & Gifts,50.59,21.72,SUP005
+P00038,Floral LED Lights 038,Seasonal,59.12,38.36,SUP007
+P00039,Handmade Cushion 039,Home Decor,33.04,16.74,SUP015
+P00040,Handmade Christmas Ornament 040,Seasonal,49.44,29.12,SUP002
+P00041,Modern Scarf 041,Accessories,19.59,8.24,SUP015
+P00042,Vintage Cutlery Set 042,Kitchen,21.79,9.64,SUP003
+P00043,Modern Umbrella 043,Accessories,4.98,3.58,SUP001
+P00044,Vintage Wall Art 044,Home Decor,31.22,16.49,SUP013
+P00045,Elegant Wall Art 045,Home Decor,1.41,0.7,SUP015
+P00046,Premium Calendar 046,Stationery,71.85,51.61,SUP018
+P00047,Vintage LED Lights 047,Seasonal,15.25,6.57,SUP002
+P00048,Classic Novelty Gift 048,Toys & Gifts,56.41,20.94,SUP019
+P00049,Minimal Umbrella 049,Accessories,12.86,9.07,SUP003
+P00050,Festive Mug 050,Kitchen,6.26,4.19,SUP013
+P00051,Floral Vase 051,Home Decor,43.95,16.03,SUP003
+P00052,Festive Umbrella 052,Accessories,39.81,27.7,SUP007
+P00053,Floral Party Banner 053,Seasonal,20.84,8.3,SUP021
+P00054,Rustic Calendar 054,Stationery,69.77,48.58,SUP001
+P00055,Festive Umbrella 055,Accessories,74.71,28.17,SUP007
+P00056,Vintage Gift Box 056,Toys & Gifts,70.08,47.37,SUP008
+P00057,Vintage Pen Set 057,Stationery,33.57,18.5,SUP010
+P00058,Classic Novelty Gift 058,Toys & Gifts,50.5,28.04,SUP022
+P00059,Bright Wall Art 059,Home Decor,9.76,3.8,SUP018
+P00060,Bright Storage Jar 060,Kitchen,45.86,28.23,SUP007
+P00061,Minimal Party Banner 061,Seasonal,37.28,25.54,SUP002
+P00062,Bright Photo Frame 062,Home Decor,4.5,2.13,SUP005
+P00063,Vintage Party Banner 063,Seasonal,55.92,30.99,SUP014
+P00064,Modern Puzzle 064,Toys & Gifts,6.8,4.6,SUP005
+P00065,Rustic Puzzle 065,Toys & Gifts,44.21,17.9,SUP005
+P00066,Rustic Candle Holder 066,Home Decor,67.55,43.54,SUP002
+P00067,Handmade Greeting Card 067,Stationery,19.65,7.62,SUP025
+P00068,Festive Mini Game 068,Toys & Gifts,56.52,39.14,SUP008
+P00069,Elegant Tea Towel 069,Kitchen,3.08,1.92,SUP011
+P00070,Bright Tote Bag 070,Accessories,12.99,7.92,SUP013
+P00071,Floral Photo Frame 071,Home Decor,15.97,11.02,SUP012
+P00072,Floral Greeting Card 072,Stationery,3.0,1.26,SUP011
+P00073,Bright Notebook 073,Stationery,27.15,14.62,SUP022
+P00074,Classic Gift Box 074,Toys & Gifts,9.76,6.92,SUP006
+P00075,Classic Gift Box 075,Toys & Gifts,9.24,4.72,SUP024
+P00076,Festive Calendar 076,Stationery,73.84,29.0,SUP019
+P00077,Classic Storage Jar 077,Kitchen,53.52,18.77,SUP018
+P00078,Rustic Easter Decoration 078,Seasonal,33.06,23.18,SUP011
+P00079,Handmade Gift Box 079,Toys & Gifts,63.79,39.31,SUP010
+P00080,Handmade Gift Box 080,Toys & Gifts,31.37,15.65,SUP010
+P00081,Floral Soft Toy 081,Toys & Gifts,32.26,22.52,SUP022
+P00082,Festive Easter Decoration 082,Seasonal,43.22,21.62,SUP001
+P00083,Floral Pen Set 083,Stationery,32.95,18.6,SUP021
+P00084,Colourful Calendar 084,Stationery,33.86,14.53,SUP016
+P00085,Handmade Easter Decoration 085,Seasonal,7.5,4.06,SUP021
+P00086,Modern Gift Box 086,Toys & Gifts,61.61,38.69,SUP022
+P00087,Floral Greeting Card 087,Stationery,12.12,4.45,SUP016
+P00088,Colourful Puzzle 088,Toys & Gifts,31.82,18.55,SUP007
+P00089,Colourful LED Lights 089,Seasonal,30.72,12.43,SUP023
+P00090,Elegant Cushion 090,Home Decor,17.39,11.26,SUP023
+P00091,Classic Mini Game 091,Toys & Gifts,42.36,29.21,SUP004
+P00092,Colourful Tote Bag 092,Accessories,50.48,36.12,SUP020
+P00093,Festive Calendar 093,Stationery,61.36,41.73,SUP014
+P00094,Vintage Mini Game 094,Toys & Gifts,56.09,29.48,SUP009
+P00095,Minimal Storage Jar 095,Kitchen,36.99,16.22,SUP015
+P00096,Floral Candle Holder 096,Home Decor,21.29,9.97,SUP018
+P00097,Vintage Wall Art 097,Home Decor,18.31,11.11,SUP023
+P00098,Elegant Mug 098,Kitchen,31.31,17.24,SUP014
+P00099,Elegant Wall Art 099,Home Decor,29.97,19.03,SUP023
+P00100,Elegant Vase 100,Home Decor,36.43,25.46,SUP010
+P00101,Minimal Wallet 101,Accessories,56.38,31.13,SUP020
+P00102,Floral Cutlery Set 102,Kitchen,21.38,11.32,SUP013
+P00103,Premium Calendar 103,Stationery,13.42,7.02,SUP005
+P00104,Classic Novelty Gift 104,Toys & Gifts,68.14,38.77,SUP022
+P00105,Handmade Cushion 105,Home Decor,32.86,22.04,SUP006
+P00106,Elegant Candle Holder 106,Home Decor,25.39,13.16,SUP011
+P00107,Elegant Scarf 107,Accessories,19.86,7.55,SUP001
+P00108,Rustic Christmas Ornament 108,Seasonal,17.79,6.68,SUP021
+P00109,Floral Cushion 109,Home Decor,15.95,5.7,SUP005
+P00110,Colourful Tea Towel 110,Kitchen,50.62,28.28,SUP007
+P00111,Rustic Scarf 111,Accessories,13.62,7.83,SUP024
+P00112,Vintage Christmas Ornament 112,Seasonal,72.4,28.24,SUP001
+P00113,Handmade Gift Wrap 113,Stationery,68.22,33.35,SUP023
+P00114,Festive Mug 114,Kitchen,52.18,30.37,SUP004
+P00115,Handmade Party Banner 115,Seasonal,45.53,17.97,SUP019
+P00116,Minimal Candle Holder 116,Home Decor,32.84,16.0,SUP017
+P00117,Classic Party Banner 117,Seasonal,63.91,41.81,SUP004
+P00118,Handmade Scarf 118,Accessories,67.0,34.85,SUP005
+P00119,Premium Tote Bag 119,Accessories,39.73,23.47,SUP020
+P00120,Colourful Mini Game 120,Toys & Gifts,33.37,20.71,SUP009
+P00121,Modern Greeting Card 121,Stationery,21.82,11.28,SUP025
+P00122,Festive Umbrella 122,Accessories,50.53,23.97,SUP016
+P00123,Colourful Greeting Card 123,Stationery,16.89,10.9,SUP011
+P00124,Premium Gift Wrap 124,Stationery,66.16,36.76,SUP017
+P00125,Floral Mug 125,Kitchen,54.36,28.85,SUP025
+P00126,Handmade Cutlery Set 126,Kitchen,53.75,27.73,SUP001
+P00127,Floral Candle Holder 127,Home Decor,31.07,13.67,SUP022
+P00128,Colourful Gift Box 128,Toys & Gifts,42.07,20.08,SUP024
+P00129,Rustic Gift Box 129,Toys & Gifts,53.09,23.9,SUP009
+P00130,Premium Mug 130,Kitchen,15.45,6.09,SUP018
+P00131,Floral Easter Decoration 131,Seasonal,17.21,9.11,SUP024
+P00132,Festive Novelty Gift 132,Toys & Gifts,22.12,8.56,SUP007
+P00133,Rustic Greeting Card 133,Stationery,14.48,5.14,SUP018
+P00134,Classic Storage Jar 134,Kitchen,73.1,40.55,SUP023
+P00135,Modern Cutlery Set 135,Kitchen,65.61,36.9,SUP016
+P00136,Rustic Wallet 136,Accessories,14.85,5.48,SUP016
+P00137,Elegant Cushion 137,Home Decor,37.52,21.14,SUP022
+P00138,Vintage Wall Art 138,Home Decor,61.07,42.82,SUP003
+P00139,Minimal Mug 139,Kitchen,57.63,33.1,SUP020
+P00140,Elegant Apron 140,Kitchen,34.48,17.72,SUP019
+P00141,Festive Scarf 141,Accessories,47.05,27.08,SUP024
+P00142,Handmade Wall Art 142,Home Decor,16.81,9.99,SUP006
+P00143,Minimal Tea Towel 143,Kitchen,6.79,2.38,SUP015
+P00144,Bright LED Lights 144,Seasonal,3.66,1.67,SUP010
+P00145,Modern LED Lights 145,Seasonal,51.94,35.93,SUP021
+P00146,Elegant Soft Toy 146,Toys & Gifts,9.71,4.21,SUP005
+P00147,Modern Greeting Card 147,Stationery,5.65,3.63,SUP020
+P00148,Colourful Party Banner 148,Seasonal,10.42,6.3,SUP023
+P00149,Minimal Scarf 149,Accessories,41.07,21.03,SUP020
+P00150,Premium Photo Frame 150,Home Decor,25.02,11.07,SUP003
+P00151,Festive Apron 151,Kitchen,71.37,51.38,SUP022
+P00152,Classic Gift Wrap 152,Stationery,57.53,23.86,SUP017
+P00153,Bright LED Lights 153,Seasonal,14.63,8.29,SUP021
+P00154,Colourful Keyring 154,Accessories,26.91,12.74,SUP022
+P00155,Rustic Wall Art 155,Home Decor,31.61,16.86,SUP022
+P00156,Classic Umbrella 156,Accessories,34.79,16.23,SUP011
+P00157,Minimal Photo Frame 157,Home Decor,62.09,21.76,SUP018
+P00158,Classic Wallet 158,Accessories,15.08,7.3,SUP025
+P00159,Classic Wallet 159,Accessories,16.26,9.0,SUP010
+P00160,Modern Wallet 160,Accessories,3.38,1.97,SUP008
+P00161,Bright Easter Decoration 161,Seasonal,41.87,23.21,SUP003
+P00162,Colourful Mug 162,Kitchen,71.1,41.92,SUP005
+P00163,Minimal Scarf 163,Accessories,53.27,26.83,SUP016
+P00164,Colourful Tote Bag 164,Accessories,41.91,20.62,SUP020
+P00165,Modern Soft Toy 165,Toys & Gifts,21.62,13.89,SUP014
+P00166,Bright Gift Wrap 166,Stationery,61.77,28.08,SUP010
+P00167,Handmade Novelty Gift 167,Toys & Gifts,37.36,15.13,SUP018
+P00168,Rustic Scarf 168,Accessories,41.95,23.12,SUP015
+P00169,Premium Greeting Card 169,Stationery,18.86,9.27,SUP025
+P00170,Rustic Keyring 170,Accessories,56.17,34.32,SUP013
+P00171,Colourful Tote Bag 171,Accessories,72.41,28.73,SUP019
+P00172,Colourful Notebook 172,Stationery,8.6,5.91,SUP001
+P00173,Elegant Easter Decoration 173,Seasonal,65.48,46.42,SUP003
+P00174,Rustic Scarf 174,Accessories,47.22,23.47,SUP003
+P00175,Elegant Gift Wrap 175,Stationery,71.62,41.68,SUP025
+P00176,Classic Umbrella 176,Accessories,46.79,20.44,SUP022
+P00177,Premium Greeting Card 177,Stationery,7.92,5.64,SUP025
+P00178,Colourful Christmas Ornament 178,Seasonal,13.52,6.23,SUP001
+P00179,Classic Candle Holder 179,Home Decor,22.89,11.19,SUP005
+P00180,Elegant Apron 180,Kitchen,42.99,27.65,SUP006
+P00181,Festive Mug 181,Kitchen,65.47,37.93,SUP008
+P00182,Vintage Umbrella 182,Accessories,18.37,10.77,SUP015
+P00183,Colourful Notebook 183,Stationery,67.71,40.67,SUP006
+P00184,Rustic Photo Frame 184,Home Decor,74.09,34.13,SUP014
+P00185,Colourful Party Banner 185,Seasonal,63.59,26.94,SUP013
+P00186,Floral Keyring 186,Accessories,29.38,14.19,SUP010
+P00187,Classic Party Banner 187,Seasonal,73.37,43.55,SUP009
+P00188,Handmade Vase 188,Home Decor,58.65,41.66,SUP020
+P00189,Bright LED Lights 189,Seasonal,58.46,25.44,SUP012
+P00190,Festive Tea Towel 190,Kitchen,19.73,12.42,SUP025
+P00191,Handmade Easter Decoration 191,Seasonal,8.42,4.9,SUP002
+P00192,Classic Calendar 192,Stationery,43.99,27.32,SUP003
+P00193,Premium Pen Set 193,Stationery,31.89,13.53,SUP018
+P00194,Minimal Gift Wrap 194,Stationery,68.62,45.1,SUP009
+P00195,Premium Scarf 195,Accessories,65.44,42.38,SUP015
+P00196,Floral Wall Art 196,Home Decor,64.69,39.98,SUP013
+P00197,Modern Gift Box 197,Toys & Gifts,59.56,21.15,SUP018
+P00198,Rustic Photo Frame 198,Home Decor,50.87,30.46,SUP019
+P00199,Modern Scarf 199,Accessories,51.02,26.76,SUP020
+P00200,Festive Gift Box 200,Toys & Gifts,17.58,6.56,SUP015

@@ -1,0 +1,501 @@
+﻿CustomerID,CustomerName,Email,Country,SignupDate,Age,Gender,LoyaltySegment
+C000001,Amelia Das,customer000001@example.com,Italy,2022-09-11,26,Female,VIP
+C000002,Ananya Das,customer000002@example.com,United Kingdom,2023-10-06,33,Male,Regular
+C000003,Amelia Taylor,customer000003@example.com,United Kingdom,2024-01-12,65,Male,VIP
+C000004,Sophia Smith,customer000004@example.com,France,2023-09-30,35,Female,Regular
+C000005,Diya Walker,customer000005@example.com,United Kingdom,2023-06-30,41,Female,VIP
+C000006,Olivia Sharma,customer000006@example.com,United Kingdom,2024-08-13,43,Non-binary,New
+C000007,Rohan Martin,customer000007@example.com,United Kingdom,2023-07-21,31,Female,New
+C000008,Leo Sen,customer000008@example.com,United Kingdom,2021-09-15,22,Male,Regular
+C000009,Liam Lee,customer000009@example.com,Belgium,2022-04-23,27,Female,New
+C000010,Mia Patel,customer000010@example.com,Other,2021-09-24,69,Male,New
+C000011,Aarav Khan,customer000011@example.com,Portugal,2021-09-27,68,Male,Regular
+C000012,Ishita Roy,customer000012@example.com,United Kingdom,2022-06-28,65,Prefer not to say,Regular
+C000013,Ethan Lee,customer000013@example.com,Spain,2023-09-03,41,Female,Regular
+C000014,Ishita Clark,customer000014@example.com,United Kingdom,2024-06-13,68,Non-binary,Regular
+C000015,Ava Walker,customer000015@example.com,Sweden,2021-05-05,43,Prefer not to say,Regular
+C000016,Rohan Thomas,customer000016@example.com,United Kingdom,2023-06-28,23,Non-binary,Regular
+C000017,Sophia Martin,customer000017@example.com,United Kingdom,2022-07-18,55,Non-binary,Regular
+C000018,Ethan Wilson,customer000018@example.com,Germany,2022-08-27,56,Prefer not to say,New
+C000019,Mia Clark,customer000019@example.com,EIRE,2024-09-02,73,Male,Regular
+C000020,Liam Walker,customer000020@example.com,Norway,2023-04-28,47,Prefer not to say,Regular
+C000021,Liam Martin,customer000021@example.com,United Kingdom,2023-05-25,34,Non-binary,VIP
+C000022,Rohan Das,customer000022@example.com,EIRE,2023-08-30,71,Female,New
+C000023,Vivaan Wilson,customer000023@example.com,United Kingdom,2023-02-03,21,Non-binary,Regular
+C000024,Amelia Walker,customer000024@example.com,United Kingdom,2024-09-24,64,Female,VIP
+C000025,Ananya Taylor,customer000025@example.com,France,2022-12-22,50,Male,New
+C000026,Olivia Walker,customer000026@example.com,United Kingdom,2021-08-10,53,Non-binary,New
+C000027,Amelia Walker,customer000027@example.com,United Kingdom,2022-04-09,53,Female,Regular
+C000028,Aarav Roy,customer000028@example.com,France,2022-07-02,35,Non-binary,VIP
+C000029,Vivaan Taylor,customer000029@example.com,United Kingdom,2022-01-07,60,Prefer not to say,New
+C000030,Rohan Clark,customer000030@example.com,Spain,2021-03-04,51,Male,Regular
+C000031,Olivia Patel,customer000031@example.com,United Kingdom,2021-11-19,64,Non-binary,Regular
+C000032,Ishita Roy,customer000032@example.com,Germany,2021-06-23,28,Female,Regular
+C000033,Amelia Brown,customer000033@example.com,United Kingdom,2024-09-17,56,Prefer not to say,Regular
+C000034,Ananya Khan,customer000034@example.com,United Kingdom,2023-11-16,45,Female,New
+C000035,Lucas Martin,customer000035@example.com,EIRE,2023-09-24,37,Female,New
+C000036,Aarav Sen,customer000036@example.com,Other,2021-04-23,37,Male,Regular
+C000037,Liam Das,customer000037@example.com,Netherlands,2022-08-16,18,Prefer not to say,Regular
+C000038,Mia Clark,customer000038@example.com,United Kingdom,2023-02-18,32,Non-binary,New
+C000039,Amelia Sharma,customer000039@example.com,Portugal,2021-03-28,47,Female,VIP
+C000040,Noah Clark,customer000040@example.com,Germany,2024-03-20,58,Prefer not to say,New
+C000041,Maya Lee,customer000041@example.com,United Kingdom,2022-10-28,57,Prefer not to say,Regular
+C000042,Amelia Walker,customer000042@example.com,Italy,2021-06-30,24,Male,Regular
+C000043,Noah Walker,customer000043@example.com,United Kingdom,2021-06-11,37,Non-binary,New
+C000044,Lucas Martin,customer000044@example.com,Netherlands,2021-06-06,25,Male,VIP
+C000045,Vivaan Sen,customer000045@example.com,United Kingdom,2024-08-14,24,Male,New
+C000046,Rohan Roy,customer000046@example.com,United Kingdom,2021-11-10,67,Prefer not to say,Regular
+C000047,Ethan Martin,customer000047@example.com,Germany,2024-04-01,74,Non-binary,VIP
+C000048,Ethan Das,customer000048@example.com,France,2021-11-06,48,Prefer not to say,Regular
+C000049,Ishita Khan,customer000049@example.com,Netherlands,2024-04-26,50,Female,New
+C000050,Olivia Walker,customer000050@example.com,United Kingdom,2021-04-27,36,Female,Regular
+C000051,Sophia Taylor,customer000051@example.com,Sweden,2021-07-04,50,Prefer not to say,Regular
+C000052,Ethan Thomas,customer000052@example.com,Germany,2021-03-26,69,Male,New
+C000053,Ishita Brown,customer000053@example.com,United Kingdom,2021-11-05,24,Non-binary,VIP
+C000054,Maya Sharma,customer000054@example.com,United Kingdom,2024-08-16,33,Prefer not to say,VIP
+C000055,Maya Khan,customer000055@example.com,Germany,2024-06-02,41,Non-binary,Regular
+C000056,Sophia Sharma,customer000056@example.com,Netherlands,2024-10-22,68,Non-binary,New
+C000057,Noah Patel,customer000057@example.com,United Kingdom,2024-10-21,34,Male,New
+C000058,Olivia Patel,customer000058@example.com,Germany,2021-10-17,59,Prefer not to say,New
+C000059,Saanvi Wilson,customer000059@example.com,EIRE,2021-06-23,42,Non-binary,Regular
+C000060,Rohan Martin,customer000060@example.com,EIRE,2023-12-15,60,Prefer not to say,Regular
+C000061,Maya Sen,customer000061@example.com,United Kingdom,2022-09-25,39,Prefer not to say,New
+C000062,Rohan Patel,customer000062@example.com,Other,2021-11-14,72,Female,Regular
+C000063,Ishita Martin,customer000063@example.com,Germany,2023-12-15,39,Male,Regular
+C000064,Sophia Lee,customer000064@example.com,United Kingdom,2022-01-06,75,Male,Regular
+C000065,Diya Brown,customer000065@example.com,United Kingdom,2023-01-17,57,Non-binary,Regular
+C000066,Mia Sen,customer000066@example.com,Netherlands,2022-04-25,37,Prefer not to say,VIP
+C000067,Leo Brown,customer000067@example.com,United Kingdom,2024-10-21,47,Non-binary,Regular
+C000068,Maya Walker,customer000068@example.com,United Kingdom,2023-05-08,30,Male,VIP
+C000069,Olivia Wilson,customer000069@example.com,United Kingdom,2023-09-12,24,Female,New
+C000070,Ethan Thomas,customer000070@example.com,Netherlands,2022-07-13,50,Male,Regular
+C000071,Ethan Thomas,customer000071@example.com,United Kingdom,2022-03-31,40,Female,Regular
+C000072,Diya Smith,customer000072@example.com,United Kingdom,2023-02-05,23,Non-binary,New
+C000073,Liam Lee,customer000073@example.com,United Kingdom,2021-07-22,27,Male,New
+C000074,Vivaan Lee,customer000074@example.com,Italy,2023-08-26,63,Prefer not to say,Regular
+C000075,Aarav Patel,customer000075@example.com,United Kingdom,2021-06-12,31,Male,Regular
+C000076,Amelia Das,customer000076@example.com,Spain,2023-12-17,67,Non-binary,New
+C000077,Amelia Martin,customer000077@example.com,United Kingdom,2022-05-04,68,Prefer not to say,New
+C000078,Sophia Wilson,customer000078@example.com,Switzerland,2023-10-21,19,Male,Regular
+C000079,Sophia Khan,customer000079@example.com,United Kingdom,2021-01-04,33,Prefer not to say,New
+C000080,Olivia Das,customer000080@example.com,France,2023-12-09,51,Female,Regular
+C000081,Noah Khan,customer000081@example.com,United Kingdom,2024-07-25,34,Female,Regular
+C000082,Ananya Lee,customer000082@example.com,United Kingdom,2022-05-09,55,Non-binary,New
+C000083,Maya Walker,customer000083@example.com,United Kingdom,2022-11-25,67,Prefer not to say,VIP
+C000084,Vivaan Das,customer000084@example.com,United Kingdom,2022-01-09,63,Prefer not to say,New
+C000085,Ishita Khan,customer000085@example.com,United Kingdom,2022-02-13,37,Prefer not to say,VIP
+C000086,Ishita Lee,customer000086@example.com,Germany,2022-06-03,59,Male,New
+C000087,Liam Patel,customer000087@example.com,Portugal,2021-04-08,25,Non-binary,Regular
+C000088,Noah Khan,customer000088@example.com,United Kingdom,2023-06-20,29,Prefer not to say,Regular
+C000089,Kabir Lee,customer000089@example.com,United Kingdom,2023-11-30,23,Prefer not to say,New
+C000090,Mia Patel,customer000090@example.com,France,2022-01-05,38,Female,New
+C000091,Ethan Taylor,customer000091@example.com,France,2022-09-20,63,Prefer not to say,New
+C000092,Ishita Clark,customer000092@example.com,United Kingdom,2023-07-05,73,Non-binary,Regular
+C000093,Ishita Das,customer000093@example.com,United Kingdom,2024-08-02,60,Prefer not to say,Regular
+C000094,Maya Sharma,customer000094@example.com,Belgium,2024-10-23,27,Prefer not to say,New
+C000095,Olivia Khan,customer000095@example.com,United Kingdom,2024-08-14,42,Female,Regular
+C000096,Olivia Brown,customer000096@example.com,EIRE,2023-01-30,66,Female,Regular
+C000097,Liam Martin,customer000097@example.com,Germany,2023-03-27,35,Male,VIP
+C000098,Ava Wilson,customer000098@example.com,United Kingdom,2022-01-17,42,Female,New
+C000099,Arjun Taylor,customer000099@example.com,United Kingdom,2023-07-03,36,Prefer not to say,New
+C000100,Ethan Roy,customer000100@example.com,United Kingdom,2021-06-01,75,Prefer not to say,VIP
+C000101,Olivia Clark,customer000101@example.com,Belgium,2022-10-17,22,Non-binary,VIP
+C000102,Maya Lee,customer000102@example.com,Switzerland,2024-07-30,41,Male,New
+C000103,Diya Lee,customer000103@example.com,United Kingdom,2021-10-12,49,Female,Regular
+C000104,Mia Roy,customer000104@example.com,Germany,2023-08-16,57,Female,New
+C000105,Lucas Smith,customer000105@example.com,United Kingdom,2023-09-08,67,Prefer not to say,Regular
+C000106,Rohan Brown,customer000106@example.com,United Kingdom,2022-10-12,47,Non-binary,New
+C000107,Leo Roy,customer000107@example.com,Belgium,2024-02-04,67,Male,Regular
+C000108,Ananya Wilson,customer000108@example.com,Italy,2021-04-24,27,Non-binary,New
+C000109,Olivia Wilson,customer000109@example.com,United Kingdom,2022-04-07,75,Non-binary,Regular
+C000110,Mia Patel,customer000110@example.com,United Kingdom,2024-07-24,26,Non-binary,Regular
+C000111,Maya Taylor,customer000111@example.com,United Kingdom,2024-08-05,55,Male,New
+C000112,Liam Walker,customer000112@example.com,France,2024-05-24,54,Female,Regular
+C000113,Leo Patel,customer000113@example.com,United Kingdom,2021-04-04,59,Male,Regular
+C000114,Aarav Brown,customer000114@example.com,United Kingdom,2024-08-01,74,Non-binary,Regular
+C000115,Noah Patel,customer000115@example.com,United Kingdom,2022-05-17,47,Female,Regular
+C000116,Ava Brown,customer000116@example.com,United Kingdom,2023-05-02,31,Non-binary,Regular
+C000117,Olivia Smith,customer000117@example.com,United Kingdom,2022-10-16,26,Non-binary,Regular
+C000118,Ethan Das,customer000118@example.com,United Kingdom,2022-05-11,35,Prefer not to say,New
+C000119,Noah Walker,customer000119@example.com,United Kingdom,2022-08-18,57,Prefer not to say,New
+C000120,Liam Thomas,customer000120@example.com,Portugal,2021-11-24,54,Non-binary,New
+C000121,Ethan Brown,customer000121@example.com,United Kingdom,2023-11-21,74,Non-binary,Regular
+C000122,Lucas Brown,customer000122@example.com,United Kingdom,2023-03-17,33,Male,Regular
+C000123,Ava Taylor,customer000123@example.com,United Kingdom,2022-07-31,74,Prefer not to say,New
+C000124,Amelia Roy,customer000124@example.com,United Kingdom,2021-08-09,74,Non-binary,Regular
+C000125,Ishita Smith,customer000125@example.com,Netherlands,2023-01-20,21,Male,Regular
+C000126,Lucas Brown,customer000126@example.com,United Kingdom,2023-03-03,66,Non-binary,Regular
+C000127,Ananya Roy,customer000127@example.com,France,2024-06-05,24,Prefer not to say,Regular
+C000128,Olivia Lee,customer000128@example.com,Other,2024-02-17,27,Male,Regular
+C000129,Ishita Sharma,customer000129@example.com,United Kingdom,2021-03-24,26,Non-binary,Regular
+C000130,Sophia Thomas,customer000130@example.com,United Kingdom,2021-11-02,50,Male,New
+C000131,Noah Taylor,customer000131@example.com,France,2021-11-29,65,Non-binary,Regular
+C000132,Mia Brown,customer000132@example.com,United Kingdom,2023-11-10,63,Non-binary,Regular
+C000133,Ananya Smith,customer000133@example.com,United Kingdom,2022-11-10,55,Non-binary,Regular
+C000134,Aarav Taylor,customer000134@example.com,Spain,2024-07-12,48,Non-binary,VIP
+C000135,Leo Sen,customer000135@example.com,Netherlands,2024-03-30,64,Female,Regular
+C000136,Sophia Lee,customer000136@example.com,United Kingdom,2024-07-12,71,Prefer not to say,New
+C000137,Leo Clark,customer000137@example.com,EIRE,2021-03-06,25,Male,New
+C000138,Amelia Clark,customer000138@example.com,United Kingdom,2021-11-07,31,Prefer not to say,Regular
+C000139,Ishita Clark,customer000139@example.com,France,2023-08-24,26,Male,Regular
+C000140,Lucas Smith,customer000140@example.com,Other,2023-09-07,38,Male,Regular
+C000141,Olivia Martin,customer000141@example.com,Germany,2024-01-24,67,Non-binary,Regular
+C000142,Kabir Wilson,customer000142@example.com,United Kingdom,2022-05-20,37,Male,VIP
+C000143,Arjun Clark,customer000143@example.com,Other,2022-08-15,63,Prefer not to say,New
+C000144,Saanvi Das,customer000144@example.com,United Kingdom,2022-07-15,54,Prefer not to say,VIP
+C000145,Vivaan Patel,customer000145@example.com,United Kingdom,2022-12-08,20,Non-binary,VIP
+C000146,Kabir Clark,customer000146@example.com,United Kingdom,2023-06-25,48,Male,New
+C000147,Kabir Roy,customer000147@example.com,Germany,2024-02-26,24,Male,New
+C000148,Diya Martin,customer000148@example.com,France,2023-12-24,32,Female,New
+C000149,Ananya Martin,customer000149@example.com,United Kingdom,2023-08-26,67,Male,New
+C000150,Amelia Martin,customer000150@example.com,Germany,2021-11-20,74,Prefer not to say,Regular
+C000151,Liam Patel,customer000151@example.com,United Kingdom,2022-08-12,59,Female,VIP
+C000152,Diya Wilson,customer000152@example.com,United Kingdom,2024-03-21,65,Female,VIP
+C000153,Ishita Walker,customer000153@example.com,United Kingdom,2021-12-27,43,Prefer not to say,New
+C000154,Ishita Sharma,customer000154@example.com,Spain,2022-08-16,37,Female,VIP
+C000155,Mia Wilson,customer000155@example.com,United Kingdom,2023-07-20,49,Male,VIP
+C000156,Ananya Khan,customer000156@example.com,United Kingdom,2022-01-30,28,Prefer not to say,Regular
+C000157,Liam Lee,customer000157@example.com,EIRE,2021-01-29,36,Male,New
+C000158,Amelia Wilson,customer000158@example.com,Switzerland,2023-04-11,38,Female,Regular
+C000159,Ava Khan,customer000159@example.com,United Kingdom,2021-10-15,33,Female,New
+C000160,Liam Patel,customer000160@example.com,United Kingdom,2022-07-01,55,Female,New
+C000161,Ishita Martin,customer000161@example.com,United Kingdom,2022-04-29,25,Prefer not to say,New
+C000162,Saanvi Clark,customer000162@example.com,United Kingdom,2023-10-27,25,Non-binary,Regular
+C000163,Ava Roy,customer000163@example.com,United Kingdom,2021-10-01,47,Non-binary,Regular
+C000164,Mia Lee,customer000164@example.com,Germany,2023-08-23,60,Male,Regular
+C000165,Rohan Wilson,customer000165@example.com,EIRE,2024-05-05,46,Non-binary,New
+C000166,Mia Thomas,customer000166@example.com,Germany,2021-05-07,50,Male,Regular
+C000167,Lucas Brown,customer000167@example.com,United Kingdom,2022-11-03,25,Male,Regular
+C000168,Ethan Lee,customer000168@example.com,United Kingdom,2023-11-12,21,Prefer not to say,New
+C000169,Ishita Wilson,customer000169@example.com,United Kingdom,2024-02-29,47,Non-binary,Regular
+C000170,Arjun Taylor,customer000170@example.com,United Kingdom,2021-01-07,22,Female,Regular
+C000171,Ishita Thomas,customer000171@example.com,EIRE,2024-01-14,75,Female,VIP
+C000172,Amelia Roy,customer000172@example.com,United Kingdom,2022-08-11,67,Male,Regular
+C000173,Amelia Khan,customer000173@example.com,Sweden,2024-08-15,75,Prefer not to say,Regular
+C000174,Noah Das,customer000174@example.com,Italy,2023-02-13,61,Male,Regular
+C000175,Mia Smith,customer000175@example.com,United Kingdom,2022-01-01,51,Male,Regular
+C000176,Aarav Patel,customer000176@example.com,United Kingdom,2021-01-08,47,Prefer not to say,Regular
+C000177,Ethan Khan,customer000177@example.com,Belgium,2022-05-22,27,Non-binary,New
+C000178,Ishita Lee,customer000178@example.com,Portugal,2021-08-20,60,Prefer not to say,Regular
+C000179,Diya Sen,customer000179@example.com,Australia,2021-02-02,22,Female,Regular
+C000180,Ishita Sen,customer000180@example.com,United Kingdom,2024-10-08,65,Female,Regular
+C000181,Ishita Roy,customer000181@example.com,United Kingdom,2022-03-21,50,Non-binary,New
+C000182,Liam Taylor,customer000182@example.com,Italy,2024-03-25,56,Non-binary,New
+C000183,Lucas Sen,customer000183@example.com,Portugal,2024-09-14,44,Non-binary,New
+C000184,Maya Martin,customer000184@example.com,Germany,2024-04-26,61,Prefer not to say,Regular
+C000185,Noah Lee,customer000185@example.com,United Kingdom,2022-12-07,51,Non-binary,Regular
+C000186,Noah Roy,customer000186@example.com,United Kingdom,2022-09-07,66,Prefer not to say,New
+C000187,Ethan Thomas,customer000187@example.com,United Kingdom,2021-10-23,21,Prefer not to say,VIP
+C000188,Noah Sen,customer000188@example.com,Germany,2021-10-02,34,Male,New
+C000189,Olivia Das,customer000189@example.com,United Kingdom,2023-07-11,52,Male,New
+C000190,Sophia Sharma,customer000190@example.com,United Kingdom,2024-05-23,73,Female,New
+C000191,Mia Sen,customer000191@example.com,Netherlands,2024-10-07,48,Male,VIP
+C000192,Arjun Thomas,customer000192@example.com,United Kingdom,2021-02-01,30,Female,Regular
+C000193,Sophia Clark,customer000193@example.com,Spain,2022-05-12,31,Prefer not to say,VIP
+C000194,Noah Brown,customer000194@example.com,Germany,2022-08-03,52,Non-binary,New
+C000195,Ethan Das,customer000195@example.com,United Kingdom,2023-10-16,69,Prefer not to say,Regular
+C000196,Olivia Khan,customer000196@example.com,United Kingdom,2022-02-21,44,Female,Regular
+C000197,Aarav Patel,customer000197@example.com,United Kingdom,2021-10-26,53,Prefer not to say,New
+C000198,Noah Taylor,customer000198@example.com,United Kingdom,2022-04-17,71,Male,Regular
+C000199,Kabir Lee,customer000199@example.com,France,2022-11-23,70,Prefer not to say,VIP
+C000200,Ethan Roy,customer000200@example.com,France,2023-10-02,64,Non-binary,New
+C000201,Maya Thomas,customer000201@example.com,Spain,2023-09-28,74,Female,Regular
+C000202,Ishita Lee,customer000202@example.com,Switzerland,2021-06-02,18,Prefer not to say,New
+C000203,Vivaan Sharma,customer000203@example.com,France,2021-05-20,31,Prefer not to say,Regular
+C000204,Sophia Thomas,customer000204@example.com,France,2024-09-27,48,Prefer not to say,New
+C000205,Aarav Sharma,customer000205@example.com,Germany,2023-04-23,51,Non-binary,Regular
+C000206,Amelia Lee,customer000206@example.com,United Kingdom,2023-10-26,29,Female,VIP
+C000207,Arjun Taylor,customer000207@example.com,Germany,2022-05-09,51,Non-binary,Regular
+C000208,Rohan Khan,customer000208@example.com,United Kingdom,2023-03-24,43,Prefer not to say,Regular
+C000209,Saanvi Martin,customer000209@example.com,Other,2022-04-08,70,Female,Regular
+C000210,Rohan Smith,customer000210@example.com,Switzerland,2021-03-06,42,Prefer not to say,Regular
+C000211,Maya Das,customer000211@example.com,United Kingdom,2021-01-20,49,Prefer not to say,Regular
+C000212,Lucas Thomas,customer000212@example.com,United Kingdom,2021-07-15,20,Male,New
+C000213,Ava Patel,customer000213@example.com,Portugal,2024-03-06,20,Female,Regular
+C000214,Leo Martin,customer000214@example.com,United Kingdom,2024-01-18,20,Male,VIP
+C000215,Leo Roy,customer000215@example.com,United Kingdom,2022-03-01,66,Prefer not to say,VIP
+C000216,Diya Taylor,customer000216@example.com,United Kingdom,2024-02-29,71,Prefer not to say,Regular
+C000217,Vivaan Lee,customer000217@example.com,Germany,2023-02-26,62,Female,Regular
+C000218,Ananya Smith,customer000218@example.com,Sweden,2021-04-20,32,Female,New
+C000219,Noah Lee,customer000219@example.com,Netherlands,2024-05-04,38,Female,Regular
+C000220,Ava Sen,customer000220@example.com,Netherlands,2023-07-12,40,Prefer not to say,Regular
+C000221,Noah Das,customer000221@example.com,EIRE,2024-09-15,67,Non-binary,Regular
+C000222,Kabir Roy,customer000222@example.com,EIRE,2021-06-18,42,Male,Regular
+C000223,Rohan Sharma,customer000223@example.com,United Kingdom,2021-08-07,37,Prefer not to say,Regular
+C000224,Rohan Roy,customer000224@example.com,United Kingdom,2021-09-29,45,Prefer not to say,Regular
+C000225,Aarav Das,customer000225@example.com,United Kingdom,2021-07-31,40,Female,Regular
+C000226,Aarav Patel,customer000226@example.com,Netherlands,2023-02-28,44,Prefer not to say,Regular
+C000227,Diya Taylor,customer000227@example.com,Spain,2024-02-20,51,Male,Regular
+C000228,Saanvi Patel,customer000228@example.com,United Kingdom,2022-07-05,49,Male,New
+C000229,Saanvi Brown,customer000229@example.com,United Kingdom,2023-05-13,68,Female,Regular
+C000230,Ava Taylor,customer000230@example.com,USA,2024-07-04,57,Male,Regular
+C000231,Noah Khan,customer000231@example.com,United Kingdom,2021-01-14,71,Prefer not to say,Regular
+C000232,Amelia Walker,customer000232@example.com,United Kingdom,2022-11-17,70,Male,New
+C000233,Ava Khan,customer000233@example.com,France,2022-02-16,29,Prefer not to say,VIP
+C000234,Ava Taylor,customer000234@example.com,United Kingdom,2024-07-20,68,Male,New
+C000235,Olivia Das,customer000235@example.com,United Kingdom,2023-03-16,54,Male,Regular
+C000236,Mia Sharma,customer000236@example.com,Germany,2024-10-28,64,Prefer not to say,VIP
+C000237,Rohan Walker,customer000237@example.com,United Kingdom,2022-08-20,72,Prefer not to say,Regular
+C000238,Diya Patel,customer000238@example.com,United Kingdom,2022-09-13,60,Male,Regular
+C000239,Ethan Taylor,customer000239@example.com,Netherlands,2021-06-01,48,Prefer not to say,Regular
+C000240,Mia Sharma,customer000240@example.com,Australia,2023-05-07,68,Non-binary,Regular
+C000241,Rohan Das,customer000241@example.com,Belgium,2024-05-01,67,Male,Regular
+C000242,Sophia Sharma,customer000242@example.com,United Kingdom,2024-08-18,54,Prefer not to say,VIP
+C000243,Ananya Sharma,customer000243@example.com,United Kingdom,2023-06-01,24,Non-binary,New
+C000244,Leo Clark,customer000244@example.com,Spain,2024-02-17,54,Male,Regular
+C000245,Leo Clark,customer000245@example.com,United Kingdom,2024-10-23,50,Male,New
+C000246,Saanvi Smith,customer000246@example.com,United Kingdom,2021-08-03,23,Female,Regular
+C000247,Saanvi Khan,customer000247@example.com,Spain,2022-12-15,47,Male,Regular
+C000248,Ethan Clark,customer000248@example.com,United Kingdom,2021-07-19,62,Prefer not to say,New
+C000249,Aarav Walker,customer000249@example.com,United Kingdom,2021-08-24,39,Female,Regular
+C000250,Lucas Roy,customer000250@example.com,United Kingdom,2022-05-15,53,Male,New
+C000251,Diya Lee,customer000251@example.com,United Kingdom,2023-08-05,43,Male,New
+C000252,Aarav Clark,customer000252@example.com,France,2023-03-22,57,Male,Regular
+C000253,Arjun Sen,customer000253@example.com,United Kingdom,2021-01-10,35,Female,Regular
+C000254,Maya Khan,customer000254@example.com,Netherlands,2024-01-05,38,Male,Regular
+C000255,Lucas Martin,customer000255@example.com,United Kingdom,2023-09-30,38,Prefer not to say,Regular
+C000256,Olivia Walker,customer000256@example.com,Germany,2022-12-14,47,Male,Regular
+C000257,Sophia Taylor,customer000257@example.com,EIRE,2022-09-02,23,Male,New
+C000258,Maya Khan,customer000258@example.com,United Kingdom,2021-08-28,62,Male,Regular
+C000259,Leo Smith,customer000259@example.com,United Kingdom,2021-10-10,45,Male,Regular
+C000260,Maya Wilson,customer000260@example.com,Germany,2024-08-14,28,Prefer not to say,New
+C000261,Sophia Sharma,customer000261@example.com,United Kingdom,2023-07-13,73,Non-binary,VIP
+C000262,Noah Wilson,customer000262@example.com,United Kingdom,2022-02-04,50,Prefer not to say,Regular
+C000263,Ava Roy,customer000263@example.com,United Kingdom,2023-06-29,23,Female,Regular
+C000264,Kabir Sen,customer000264@example.com,United Kingdom,2021-03-08,52,Non-binary,New
+C000265,Mia Wilson,customer000265@example.com,United Kingdom,2023-10-12,25,Female,New
+C000266,Mia Walker,customer000266@example.com,Germany,2023-01-22,66,Female,Regular
+C000267,Amelia Das,customer000267@example.com,United Kingdom,2022-03-24,65,Male,New
+C000268,Kabir Khan,customer000268@example.com,Other,2023-07-11,73,Female,Regular
+C000269,Arjun Lee,customer000269@example.com,Other,2022-05-01,65,Non-binary,VIP
+C000270,Maya Taylor,customer000270@example.com,France,2023-05-27,26,Male,Regular
+C000271,Olivia Wilson,customer000271@example.com,Belgium,2024-03-13,35,Male,New
+C000272,Leo Patel,customer000272@example.com,EIRE,2022-08-16,72,Female,New
+C000273,Ishita Patel,customer000273@example.com,Spain,2023-04-23,73,Male,Regular
+C000274,Liam Walker,customer000274@example.com,United Kingdom,2021-10-27,33,Prefer not to say,Regular
+C000275,Amelia Smith,customer000275@example.com,Germany,2022-07-05,46,Female,Regular
+C000276,Noah Wilson,customer000276@example.com,Norway,2021-07-10,65,Non-binary,Regular
+C000277,Ava Khan,customer000277@example.com,Portugal,2023-07-21,55,Female,VIP
+C000278,Ethan Martin,customer000278@example.com,Switzerland,2021-07-10,60,Non-binary,VIP
+C000279,Arjun Smith,customer000279@example.com,Netherlands,2023-03-26,70,Male,Regular
+C000280,Liam Wilson,customer000280@example.com,United Kingdom,2022-08-04,54,Male,Regular
+C000281,Ishita Sharma,customer000281@example.com,United Kingdom,2022-12-05,24,Prefer not to say,New
+C000282,Ethan Brown,customer000282@example.com,Australia,2021-11-20,18,Prefer not to say,New
+C000283,Saanvi Roy,customer000283@example.com,EIRE,2021-09-28,73,Non-binary,New
+C000284,Olivia Martin,customer000284@example.com,United Kingdom,2021-06-18,75,Male,New
+C000285,Amelia Martin,customer000285@example.com,France,2022-04-25,23,Female,New
+C000286,Leo Sen,customer000286@example.com,United Kingdom,2021-09-29,51,Prefer not to say,New
+C000287,Amelia Clark,customer000287@example.com,EIRE,2021-09-04,26,Prefer not to say,New
+C000288,Ananya Khan,customer000288@example.com,United Kingdom,2021-07-29,41,Non-binary,New
+C000289,Vivaan Das,customer000289@example.com,Netherlands,2021-09-30,51,Female,Regular
+C000290,Arjun Martin,customer000290@example.com,United Kingdom,2022-12-21,65,Male,VIP
+C000291,Arjun Das,customer000291@example.com,France,2023-06-26,75,Female,New
+C000292,Olivia Smith,customer000292@example.com,United Kingdom,2023-02-26,38,Male,New
+C000293,Mia Taylor,customer000293@example.com,France,2022-05-24,56,Non-binary,Regular
+C000294,Saanvi Sen,customer000294@example.com,EIRE,2024-09-10,51,Male,Regular
+C000295,Diya Brown,customer000295@example.com,United Kingdom,2021-04-22,42,Female,New
+C000296,Lucas Thomas,customer000296@example.com,France,2021-05-26,18,Non-binary,VIP
+C000297,Amelia Khan,customer000297@example.com,United Kingdom,2024-03-10,52,Male,Regular
+C000298,Aarav Taylor,customer000298@example.com,USA,2021-05-30,22,Female,New
+C000299,Noah Wilson,customer000299@example.com,United Kingdom,2021-05-04,36,Prefer not to say,Regular
+C000300,Mia Wilson,customer000300@example.com,United Kingdom,2024-08-04,57,Male,New
+C000301,Arjun Lee,customer000301@example.com,United Kingdom,2023-11-14,27,Non-binary,Regular
+C000302,Rohan Patel,customer000302@example.com,France,2024-08-23,62,Prefer not to say,Regular
+C000303,Diya Das,customer000303@example.com,Switzerland,2021-04-29,45,Female,Regular
+C000304,Maya Das,customer000304@example.com,France,2022-09-26,18,Male,Regular
+C000305,Lucas Wilson,customer000305@example.com,United Kingdom,2022-12-12,68,Non-binary,New
+C000306,Ananya Lee,customer000306@example.com,United Kingdom,2022-07-05,75,Female,New
+C000307,Rohan Patel,customer000307@example.com,United Kingdom,2023-12-09,63,Female,Regular
+C000308,Ava Walker,customer000308@example.com,United Kingdom,2021-04-24,54,Male,Regular
+C000309,Leo Martin,customer000309@example.com,United Kingdom,2021-07-30,64,Female,New
+C000310,Aarav Sen,customer000310@example.com,United Kingdom,2021-04-01,20,Prefer not to say,Regular
+C000311,Ishita Wilson,customer000311@example.com,Australia,2022-01-02,69,Prefer not to say,New
+C000312,Kabir Walker,customer000312@example.com,United Kingdom,2022-10-18,22,Non-binary,New
+C000313,Maya Sen,customer000313@example.com,EIRE,2021-04-18,69,Female,VIP
+C000314,Saanvi Lee,customer000314@example.com,United Kingdom,2023-08-11,72,Non-binary,New
+C000315,Olivia Sen,customer000315@example.com,Germany,2021-01-17,36,Non-binary,Regular
+C000316,Leo Brown,customer000316@example.com,United Kingdom,2023-01-25,67,Male,Regular
+C000317,Vivaan Sharma,customer000317@example.com,Germany,2022-05-18,44,Female,New
+C000318,Liam Sharma,customer000318@example.com,United Kingdom,2021-01-20,66,Prefer not to say,Regular
+C000319,Arjun Wilson,customer000319@example.com,Spain,2021-08-01,33,Prefer not to say,Regular
+C000320,Kabir Das,customer000320@example.com,United Kingdom,2021-10-19,20,Male,VIP
+C000321,Ethan Clark,customer000321@example.com,United Kingdom,2023-02-02,23,Female,Regular
+C000322,Rohan Taylor,customer000322@example.com,France,2023-03-19,54,Female,Regular
+C000323,Saanvi Patel,customer000323@example.com,Sweden,2022-04-30,72,Non-binary,VIP
+C000324,Liam Brown,customer000324@example.com,United Kingdom,2022-10-31,35,Male,New
+C000325,Ananya Roy,customer000325@example.com,United Kingdom,2024-04-12,24,Male,Regular
+C000326,Mia Khan,customer000326@example.com,United Kingdom,2021-09-05,67,Male,Regular
+C000327,Rohan Roy,customer000327@example.com,United Kingdom,2021-09-03,69,Non-binary,Regular
+C000328,Arjun Walker,customer000328@example.com,EIRE,2021-03-24,72,Non-binary,New
+C000329,Noah Wilson,customer000329@example.com,EIRE,2022-12-30,21,Non-binary,New
+C000330,Noah Walker,customer000330@example.com,Other,2021-03-05,46,Male,New
+C000331,Ananya Sharma,customer000331@example.com,United Kingdom,2021-10-14,21,Male,New
+C000332,Rohan Taylor,customer000332@example.com,Belgium,2023-02-02,55,Non-binary,VIP
+C000333,Arjun Thomas,customer000333@example.com,United Kingdom,2021-05-13,59,Prefer not to say,Regular
+C000334,Ananya Sharma,customer000334@example.com,United Kingdom,2022-11-11,47,Female,New
+C000335,Ava Sharma,customer000335@example.com,Germany,2023-03-20,42,Prefer not to say,New
+C000336,Kabir Patel,customer000336@example.com,United Kingdom,2022-01-19,46,Male,New
+C000337,Saanvi Brown,customer000337@example.com,France,2022-05-19,44,Prefer not to say,New
+C000338,Amelia Sen,customer000338@example.com,United Kingdom,2021-10-09,59,Male,Regular
+C000339,Noah Lee,customer000339@example.com,Belgium,2021-02-09,63,Non-binary,Regular
+C000340,Leo Wilson,customer000340@example.com,Netherlands,2022-12-06,38,Prefer not to say,New
+C000341,Diya Sharma,customer000341@example.com,United Kingdom,2024-05-07,75,Non-binary,New
+C000342,Olivia Lee,customer000342@example.com,Other,2023-12-21,55,Male,VIP
+C000343,Diya Patel,customer000343@example.com,United Kingdom,2024-09-07,52,Female,Regular
+C000344,Noah Khan,customer000344@example.com,USA,2024-03-25,71,Male,New
+C000345,Leo Sharma,customer000345@example.com,Germany,2023-01-05,63,Non-binary,VIP
+C000346,Arjun Walker,customer000346@example.com,Germany,2024-02-28,69,Prefer not to say,Regular
+C000347,Rohan Sharma,customer000347@example.com,United Kingdom,2021-03-19,32,Male,New
+C000348,Sophia Sen,customer000348@example.com,United Kingdom,2022-11-11,69,Male,New
+C000349,Ishita Sharma,customer000349@example.com,United Kingdom,2022-10-25,27,Male,Regular
+C000350,Rohan Khan,customer000350@example.com,Switzerland,2023-01-18,63,Prefer not to say,Regular
+C000351,Vivaan Roy,customer000351@example.com,United Kingdom,2022-10-23,64,Prefer not to say,Regular
+C000352,Liam Roy,customer000352@example.com,Sweden,2024-08-22,63,Non-binary,New
+C000353,Noah Patel,customer000353@example.com,Germany,2021-12-26,64,Non-binary,New
+C000354,Noah Walker,customer000354@example.com,Spain,2024-03-19,67,Female,New
+C000355,Diya Martin,customer000355@example.com,United Kingdom,2024-06-06,54,Female,VIP
+C000356,Diya Khan,customer000356@example.com,United Kingdom,2021-06-09,38,Male,Regular
+C000357,Liam Brown,customer000357@example.com,Sweden,2024-10-04,18,Non-binary,New
+C000358,Kabir Lee,customer000358@example.com,EIRE,2022-12-19,24,Female,New
+C000359,Maya Thomas,customer000359@example.com,United Kingdom,2023-05-10,44,Prefer not to say,VIP
+C000360,Ananya Walker,customer000360@example.com,United Kingdom,2023-02-08,48,Male,New
+C000361,Saanvi Sharma,customer000361@example.com,United Kingdom,2021-03-10,38,Non-binary,VIP
+C000362,Noah Roy,customer000362@example.com,United Kingdom,2021-12-15,64,Female,Regular
+C000363,Liam Taylor,customer000363@example.com,Norway,2021-07-10,57,Prefer not to say,Regular
+C000364,Maya Taylor,customer000364@example.com,United Kingdom,2024-08-31,74,Prefer not to say,New
+C000365,Arjun Smith,customer000365@example.com,United Kingdom,2022-02-25,62,Non-binary,Regular
+C000366,Ishita Smith,customer000366@example.com,United Kingdom,2021-07-16,54,Prefer not to say,New
+C000367,Rohan Patel,customer000367@example.com,United Kingdom,2023-05-26,70,Prefer not to say,New
+C000368,Saanvi Das,customer000368@example.com,United Kingdom,2021-12-16,48,Female,New
+C000369,Kabir Das,customer000369@example.com,United Kingdom,2023-09-29,59,Prefer not to say,New
+C000370,Maya Brown,customer000370@example.com,Norway,2023-01-27,20,Non-binary,Regular
+C000371,Leo Sharma,customer000371@example.com,United Kingdom,2022-07-05,27,Female,New
+C000372,Amelia Lee,customer000372@example.com,United Kingdom,2024-01-14,55,Male,Regular
+C000373,Amelia Wilson,customer000373@example.com,Switzerland,2023-12-07,61,Prefer not to say,Regular
+C000374,Rohan Smith,customer000374@example.com,United Kingdom,2022-09-05,75,Female,Regular
+C000375,Sophia Roy,customer000375@example.com,Italy,2024-03-16,25,Prefer not to say,New
+C000376,Arjun Roy,customer000376@example.com,Other,2022-03-10,20,Prefer not to say,New
+C000377,Vivaan Walker,customer000377@example.com,EIRE,2022-02-18,56,Non-binary,New
+C000378,Rohan Smith,customer000378@example.com,Spain,2021-05-18,53,Prefer not to say,Regular
+C000379,Ethan Thomas,customer000379@example.com,Switzerland,2023-12-01,73,Female,Regular
+C000380,Amelia Das,customer000380@example.com,France,2023-12-07,44,Male,New
+C000381,Ananya Taylor,customer000381@example.com,Germany,2021-07-25,67,Female,Regular
+C000382,Amelia Patel,customer000382@example.com,Portugal,2022-12-06,42,Prefer not to say,Regular
+C000383,Kabir Smith,customer000383@example.com,United Kingdom,2021-12-19,27,Prefer not to say,New
+C000384,Diya Sharma,customer000384@example.com,Norway,2022-11-10,65,Prefer not to say,VIP
+C000385,Liam Walker,customer000385@example.com,Norway,2021-02-11,68,Non-binary,New
+C000386,Diya Roy,customer000386@example.com,Switzerland,2021-07-21,37,Prefer not to say,Regular
+C000387,Sophia Martin,customer000387@example.com,United Kingdom,2023-05-04,23,Male,Regular
+C000388,Ava Lee,customer000388@example.com,Italy,2023-04-14,51,Non-binary,Regular
+C000389,Rohan Patel,customer000389@example.com,United Kingdom,2021-11-22,63,Prefer not to say,New
+C000390,Aarav Roy,customer000390@example.com,Switzerland,2024-03-10,30,Male,Regular
+C000391,Ishita Thomas,customer000391@example.com,United Kingdom,2023-07-24,41,Male,New
+C000392,Noah Martin,customer000392@example.com,Belgium,2023-11-01,25,Female,New
+C000393,Maya Walker,customer000393@example.com,United Kingdom,2023-07-03,48,Non-binary,New
+C000394,Rohan Patel,customer000394@example.com,Switzerland,2022-06-14,19,Prefer not to say,New
+C000395,Diya Martin,customer000395@example.com,Switzerland,2022-03-15,32,Male,New
+C000396,Aarav Brown,customer000396@example.com,United Kingdom,2021-02-11,26,Male,Regular
+C000397,Sophia Lee,customer000397@example.com,United Kingdom,2022-06-01,37,Non-binary,Regular
+C000398,Ethan Patel,customer000398@example.com,United Kingdom,2022-12-16,31,Prefer not to say,New
+C000399,Noah Taylor,customer000399@example.com,Germany,2024-07-01,24,Female,Regular
+C000400,Mia Martin,customer000400@example.com,France,2023-02-06,56,Non-binary,New
+C000401,Liam Patel,customer000401@example.com,United Kingdom,2021-05-11,58,Non-binary,VIP
+C000402,Saanvi Sen,customer000402@example.com,United Kingdom,2024-08-27,27,Male,VIP
+C000403,Noah Martin,customer000403@example.com,Belgium,2024-05-13,38,Male,Regular
+C000404,Kabir Thomas,customer000404@example.com,France,2022-08-29,44,Prefer not to say,Regular
+C000405,Arjun Khan,customer000405@example.com,United Kingdom,2024-03-17,64,Male,Regular
+C000406,Olivia Wilson,customer000406@example.com,France,2023-09-02,37,Male,Regular
+C000407,Saanvi Das,customer000407@example.com,Portugal,2022-01-06,48,Male,Regular
+C000408,Maya Martin,customer000408@example.com,Spain,2024-02-19,75,Non-binary,Regular
+C000409,Saanvi Smith,customer000409@example.com,United Kingdom,2022-04-03,68,Non-binary,Regular
+C000410,Ananya Brown,customer000410@example.com,Germany,2023-08-08,21,Female,Regular
+C000411,Noah Wilson,customer000411@example.com,United Kingdom,2021-09-03,37,Prefer not to say,New
+C000412,Arjun Khan,customer000412@example.com,Switzerland,2021-10-09,44,Prefer not to say,New
+C000413,Rohan Brown,customer000413@example.com,Portugal,2022-01-05,39,Male,New
+C000414,Kabir Sen,customer000414@example.com,United Kingdom,2023-07-15,66,Male,Regular
+C000415,Vivaan Taylor,customer000415@example.com,United Kingdom,2021-06-30,45,Prefer not to say,Regular
+C000416,Aarav Sharma,customer000416@example.com,Sweden,2023-02-25,52,Male,Regular
+C000417,Lucas Sen,customer000417@example.com,USA,2022-10-22,19,Female,Regular
+C000418,Saanvi Roy,customer000418@example.com,United Kingdom,2022-12-07,24,Prefer not to say,Regular
+C000419,Ishita Patel,customer000419@example.com,United Kingdom,2021-05-14,36,Prefer not to say,Regular
+C000420,Amelia Thomas,customer000420@example.com,Germany,2022-11-23,61,Male,New
+C000421,Arjun Roy,customer000421@example.com,Italy,2023-01-06,69,Prefer not to say,New
+C000422,Arjun Clark,customer000422@example.com,United Kingdom,2021-09-26,19,Male,New
+C000423,Noah Thomas,customer000423@example.com,EIRE,2021-03-18,58,Non-binary,Regular
+C000424,Ishita Martin,customer000424@example.com,France,2024-05-01,24,Female,New
+C000425,Noah Das,customer000425@example.com,United Kingdom,2023-06-29,53,Non-binary,Regular
+C000426,Aarav Patel,customer000426@example.com,United Kingdom,2024-07-14,44,Female,Regular
+C000427,Vivaan Smith,customer000427@example.com,United Kingdom,2024-05-25,71,Female,Regular
+C000428,Ananya Lee,customer000428@example.com,France,2022-08-02,24,Prefer not to say,New
+C000429,Lucas Sen,customer000429@example.com,United Kingdom,2022-06-23,40,Prefer not to say,New
+C000430,Arjun Clark,customer000430@example.com,United Kingdom,2023-10-14,48,Non-binary,New
+C000431,Ananya Walker,customer000431@example.com,United Kingdom,2021-07-02,54,Prefer not to say,New
+C000432,Rohan Clark,customer000432@example.com,United Kingdom,2023-11-14,64,Female,VIP
+C000433,Saanvi Patel,customer000433@example.com,France,2023-07-25,47,Female,New
+C000434,Saanvi Khan,customer000434@example.com,United Kingdom,2021-03-22,69,Non-binary,Regular
+C000435,Aarav Walker,customer000435@example.com,United Kingdom,2021-04-04,26,Male,New
+C000436,Kabir Thomas,customer000436@example.com,Norway,2024-06-27,64,Female,Regular
+C000437,Noah Smith,customer000437@example.com,United Kingdom,2021-08-22,47,Non-binary,Regular
+C000438,Amelia Martin,customer000438@example.com,EIRE,2023-09-07,74,Male,New
+C000439,Maya Das,customer000439@example.com,EIRE,2021-05-01,44,Prefer not to say,Regular
+C000440,Sophia Smith,customer000440@example.com,EIRE,2022-01-07,67,Non-binary,Regular
+C000441,Ava Thomas,customer000441@example.com,Portugal,2021-09-25,49,Female,VIP
+C000442,Kabir Martin,customer000442@example.com,United Kingdom,2021-05-10,38,Female,Regular
+C000443,Leo Sen,customer000443@example.com,EIRE,2024-03-26,60,Non-binary,Regular
+C000444,Ananya Smith,customer000444@example.com,EIRE,2024-06-20,60,Male,Regular
+C000445,Noah Roy,customer000445@example.com,France,2024-08-06,71,Female,New
+C000446,Ava Walker,customer000446@example.com,Australia,2023-11-02,49,Male,New
+C000447,Liam Patel,customer000447@example.com,United Kingdom,2022-05-09,21,Male,Regular
+C000448,Rohan Brown,customer000448@example.com,United Kingdom,2022-04-27,46,Prefer not to say,New
+C000449,Ananya Brown,customer000449@example.com,United Kingdom,2022-10-10,65,Female,New
+C000450,Mia Sharma,customer000450@example.com,United Kingdom,2024-02-16,70,Female,Regular
+C000451,Saanvi Thomas,customer000451@example.com,Sweden,2024-07-29,50,Male,Regular
+C000452,Olivia Walker,customer000452@example.com,United Kingdom,2022-11-30,21,Male,Regular
+C000453,Sophia Brown,customer000453@example.com,United Kingdom,2024-06-23,63,Non-binary,Regular
+C000454,Diya Sharma,customer000454@example.com,United Kingdom,2024-09-11,39,Non-binary,Regular
+C000455,Mia Wilson,customer000455@example.com,Sweden,2022-08-21,41,Female,New
+C000456,Amelia Das,customer000456@example.com,United Kingdom,2021-10-15,34,Male,New
+C000457,Arjun Brown,customer000457@example.com,Australia,2023-03-16,70,Male,Regular
+C000458,Ishita Thomas,customer000458@example.com,United Kingdom,2023-04-29,58,Female,Regular
+C000459,Leo Wilson,customer000459@example.com,United Kingdom,2024-09-10,26,Prefer not to say,New
+C000460,Amelia Walker,customer000460@example.com,Spain,2024-02-08,55,Prefer not to say,VIP
+C000461,Leo Roy,customer000461@example.com,Netherlands,2021-12-29,64,Male,New
+C000462,Liam Wilson,customer000462@example.com,France,2024-05-26,74,Prefer not to say,Regular
+C000463,Kabir Smith,customer000463@example.com,France,2022-05-24,39,Non-binary,Regular
+C000464,Sophia Clark,customer000464@example.com,United Kingdom,2023-04-26,74,Non-binary,Regular
+C000465,Mia Martin,customer000465@example.com,Germany,2022-10-05,31,Male,New
+C000466,Vivaan Clark,customer000466@example.com,EIRE,2022-12-09,59,Male,Regular
+C000467,Ananya Lee,customer000467@example.com,EIRE,2022-10-23,40,Prefer not to say,Regular
+C000468,Mia Patel,customer000468@example.com,USA,2023-05-05,74,Prefer not to say,Regular
+C000469,Noah Roy,customer000469@example.com,Germany,2021-02-21,21,Female,New
+C000470,Saanvi Martin,customer000470@example.com,Spain,2021-11-26,34,Male,Regular
+C000471,Arjun Lee,customer000471@example.com,EIRE,2022-08-28,52,Female,Regular
+C000472,Mia Walker,customer000472@example.com,United Kingdom,2024-06-15,32,Prefer not to say,New
+C000473,Ishita Thomas,customer000473@example.com,Netherlands,2022-08-13,42,Prefer not to say,Regular
+C000474,Mia Sharma,customer000474@example.com,Netherlands,2022-10-03,18,Non-binary,New
+C000475,Diya Thomas,customer000475@example.com,Portugal,2023-06-27,58,Non-binary,Regular
+C000476,Arjun Lee,customer000476@example.com,Germany,2024-05-20,64,Male,New
+C000477,Rohan Roy,customer000477@example.com,United Kingdom,2024-10-30,29,Female,Regular
+C000478,Kabir Roy,customer000478@example.com,United Kingdom,2024-02-14,28,Non-binary,New
+C000479,Ishita Roy,customer000479@example.com,United Kingdom,2021-11-14,38,Female,Regular
+C000480,Saanvi Brown,customer000480@example.com,France,2024-09-17,68,Non-binary,New
+C000481,Diya Roy,customer000481@example.com,EIRE,2023-12-13,51,Female,Regular
+C000482,Mia Smith,customer000482@example.com,United Kingdom,2024-01-18,23,Non-binary,New
+C000483,Liam Khan,customer000483@example.com,United Kingdom,2022-11-11,36,Male,VIP
+C000484,Mia Walker,customer000484@example.com,France,2023-08-31,66,Female,New
+C000485,Sophia Thomas,customer000485@example.com,United Kingdom,2022-05-08,57,Male,VIP
+C000486,Noah Thomas,customer000486@example.com,EIRE,2022-10-20,68,Female,Regular
+C000487,Aarav Thomas,customer000487@example.com,Germany,2022-08-03,51,Non-binary,Regular
+C000488,Ishita Patel,customer000488@example.com,United Kingdom,2023-09-24,75,Male,New
+C000489,Maya Lee,customer000489@example.com,United Kingdom,2021-07-16,52,Female,Regular
+C000490,Arjun Walker,customer000490@example.com,United Kingdom,2024-07-13,61,Prefer not to say,Regular
+C000491,Rohan Clark,customer000491@example.com,United Kingdom,2023-06-11,61,Male,New
+C000492,Rohan Das,customer000492@example.com,EIRE,2021-03-19,21,Male,Regular
+C000493,Diya Thomas,customer000493@example.com,Germany,2024-03-23,34,Prefer not to say,Regular
+C000494,Liam Sharma,customer000494@example.com,France,2023-06-06,42,Female,Regular
+C000495,Rohan Lee,customer000495@example.com,France,2024-06-20,65,Female,Regular
+C000496,Ananya Patel,customer000496@example.com,United Kingdom,2023-10-27,68,Non-binary,Regular
+C000497,Noah Smith,customer000497@example.com,United Kingdom,2023-06-16,70,Female,Regular
+C000498,Noah Lee,customer000498@example.com,Germany,2021-10-07,69,Non-binary,VIP
+C000499,Olivia Sharma,customer000499@example.com,United Kingdom,2024-10-19,53,Male,New
+C000500,Noah Wilson,customer000500@example.com,United Kingdom,2024-05-06,53,Female,New
