@@ -1,0 +1,501 @@
+customer_id,segment,recency,frequency,monetary,churn_probability,risk_band,spend_last_365d,expected_spend_next_period,revenue_at_risk,recommended_products,action,contact_now
+C000258,Champions,24,12,3280.4,0.6637,High,2180.97,537.7734246575342,356.92,Elegant Scarf 107; Festive Mug 114,PRIORITY win-back: personal offer / call from account manager,True
+C000219,Champions,192,13,3348.12,0.6188,Medium,2312.33,570.1635616438356,352.82,Floral Soft Toy 081; Minimal Scarf 149,Loyalty reward / early access to new products,True
+C000023,Champions,30,17,3652.53,0.7688,High,1785.35,440.22328767123287,338.44,Elegant Cutlery Set 014; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,True
+C000274,Champions,30,17,3649.85,0.7162,High,1912.2,471.5013698630137,337.69,Handmade Gift Wrap 113; Rustic Scarf 111,PRIORITY win-back: personal offer / call from account manager,True
+C000012,Champions,48,15,3175.84,0.5833,Low,2117.63,522.1553424657535,304.57,Modern Soft Toy 165; Handmade Gift Wrap 113,Reward + ask for review or referral,False
+C000118,Champions,125,12,3719.65,0.5024,Low,2339.09,576.7619178082192,289.77,Bright Storage Jar 060; Handmade Novelty Gift 167,Reward + ask for review or referral,False
+C000229,Champions,103,9,2508.01,0.6813,High,1661.73,409.74164383561646,279.16,Colourful Party Banner 148; Floral Soft Toy 081,PRIORITY win-back: personal offer / call from account manager,True
+C000164,Loyal,16,12,2994.44,0.4515,Low,2415.87,595.6939726027397,268.96,Handmade Calendar 033; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000129,Loyal,1,13,2945.57,0.6772,High,1559.78,384.6032876712329,260.45,Handmade Party Banner 115; Handmade Cushion 039,PRIORITY win-back: personal offer / call from account manager,True
+C000128,Champions,129,11,2577.68,0.6817,High,1532.18,377.79780821917814,257.54,Handmade Gift Wrap 113; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,True
+C000391,Champions,26,12,2944.07,0.6131,Medium,1691.3200000000002,417.03780821917815,255.69,Handmade Gift Wrap 113; Colourful Calendar 084,Loyalty reward / early access to new products,True
+C000432,Champions,20,12,3282.87,0.6402,Medium,1552.96,382.9216438356164,245.15,Modern Cutlery Set 135; Festive Mug 114,Loyalty reward / early access to new products,True
+C000052,Champions,117,18,3883.42,0.7306,High,1280.51,315.7421917808219,230.68,Handmade Gift Wrap 113; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,True
+C000236,Champions,38,11,2386.74,0.5858,Medium,1575.47,388.4720547945205,227.57,Floral Soft Toy 081; Handmade Scarf 118,Loyalty reward / early access to new products,True
+C000268,At Risk,115,8,2435.96,0.593,Medium,1519.98,374.7895890410959,222.25,Floral Notebook 011; Floral Candle Holder 127,Regular newsletter with recommended products,True
+C000148,At Risk,153,8,2935.05,0.7385,High,1198.78,295.5895890410959,218.29,Handmade Gift Wrap 113; Floral Soft Toy 081,Win-back email with discount coupon,True
+C000227,Champions,151,11,2529.1800000000003,0.6711,High,1317.24,324.79890410958905,217.97,Handmade Gift Wrap 113; Festive Mug 114,PRIORITY win-back: personal offer / call from account manager,True
+C000447,At Risk,103,7,1817.13,0.5976,Medium,1465.46,361.346301369863,215.94,Handmade Gift Wrap 113; Vintage Party Banner 063,Regular newsletter with recommended products,True
+C000106,Champions,46,12,2367.51,0.5814,Low,1480.63,365.08684931506855,212.26,Modern Cutlery Set 135; Floral Soft Toy 081,Reward + ask for review or referral,False
+C000373,Champions,30,15,3230.79,0.6185,Medium,1362.1599999999999,335.87506849315065,207.74,Handmade Scarf 118; Floral Soft Toy 081,Loyalty reward / early access to new products,True
+C000486,Champions,19,13,3139.84,0.645,Medium,1298.97,320.29397260273976,206.59,Modern Scarf 041; Premium Calendar 103,Loyalty reward / early access to new products,True
+C000354,Loyal,7,9,2196.37,0.521,Low,1593.46,392.90794520547945,204.71,Floral Soft Toy 081; Floral Candle Holder 127,Regular newsletter with recommended products,False
+C000292,Loyal,1,7,2144.19,0.5809,Low,1427.25,351.9246575342466,204.43,Handmade Gift Wrap 113; Handmade Scarf 118,Regular newsletter with recommended products,False
+C000282,Champions,111,11,2504.9,0.6684,High,1239.94,305.73863013698633,204.36,Rustic Scarf 111; Handmade Gift Wrap 113,PRIORITY win-back: personal offer / call from account manager,True
+C000478,Champions,102,16,3501.5,0.5587,Low,1452.9,358.2493150684932,200.15,Festive Gift Box 200; Vintage LED Lights 047,Reward + ask for review or referral,False
+C000078,Champions,146,14,3473.2,0.59,Medium,1368.3500000000001,337.4013698630137,199.07,Colourful Christmas Ornament 178; Rustic Scarf 111,Loyalty reward / early access to new products,True
+C000132,At Risk,81,8,2061.13,0.5934,Medium,1355.81,334.30931506849316,198.38,Handmade Greeting Card 067; Handmade Gift Wrap 113,Regular newsletter with recommended products,True
+C000347,Champions,55,9,2477.17,0.5504,Low,1418.8899999999999,349.86328767123285,192.56,Festive Mug 114; Festive Mug 181,Reward + ask for review or referral,False
+C000008,At Risk,166,9,2750.21,0.5424,Low,1426.58,351.7594520547945,190.79,Colourful Calendar 084; Floral Candle Holder 127,Regular newsletter with recommended products,False
+C000077,Loyal,4,13,3086.17,0.6481,Medium,1189.44,293.28657534246577,190.08,Handmade Gift Wrap 113; Festive Mug 114,Loyalty reward / early access to new products,True
+C000194,Loyal,13,16,2622.3,0.7575,High,1016.3,250.5945205479452,189.83,Colourful Christmas Ornament 178; Handmade Gift Wrap 113,PRIORITY win-back: personal offer / call from account manager,True
+C000212,Loyal,27,10,3026.57,0.6201,Medium,1240.3,305.827397260274,189.64,Floral Mug 125; Festive Mug 114,Loyalty reward / early access to new products,True
+C000410,Loyal,31,13,1626.8400000000001,0.6187,Medium,1240.25,305.8150684931507,189.21,Handmade Scarf 118; Colourful Party Banner 148,Loyalty reward / early access to new products,True
+C000344,Loyal,37,8,1662.25,0.5763,Low,1311.24,323.3194520547945,186.33,Colourful Calendar 084; Modern LED Lights 030,Regular newsletter with recommended products,False
+C000050,Loyal,18,12,2731.42,0.6893,High,1080.1399999999999,266.3358904109589,183.59,Handmade Gift Wrap 113; Modern Soft Toy 165,PRIORITY win-back: personal offer / call from account manager,True
+C000247,Champions,16,21,4406.21,0.8107,High,895.16,220.72438356164383,178.94,Festive Mug 114; Premium Mug 130,PRIORITY win-back: personal offer / call from account manager,True
+C000173,Champions,22,15,2949.92,0.6475,Medium,1116.66,275.3408219178082,178.28,Festive Umbrella 052; Colourful Calendar 084,Loyalty reward / early access to new products,True
+C000187,Champions,26,15,2466.96,0.6728,High,1037.6,255.8465753424657,172.13,Floral Photo Frame 071; Rustic Scarf 111,PRIORITY win-back: personal offer / call from account manager,True
+C000403,Champions,54,12,2938.54,0.6821,High,1006.32,248.133698630137,169.25,Rustic Gift Box 129; Handmade Gift Wrap 113,PRIORITY win-back: personal offer / call from account manager,True
+C000104,Champions,50,11,2563.89,0.684,High,986.46,243.23671232876714,166.37,Vintage LED Lights 047; Festive Gift Box 200,PRIORITY win-back: personal offer / call from account manager,True
+C000018,At Risk,254,8,1906.3999999999999,0.6481,Medium,1026.94,253.21808219178084,164.11,Handmade Calendar 033; Festive Mug 181,Regular newsletter with recommended products,True
+C000109,Champions,96,10,3766.8,0.626,Medium,1049.6100000000001,258.8079452054795,162.01,Minimal Candle Holder 116; Floral Soft Toy 081,Loyalty reward / early access to new products,True
+C000032,Loyal,7,10,2620.13,0.6449,Medium,1018.32,251.09260273972603,161.93,Handmade Scarf 118; Modern Cutlery Set 135,Loyalty reward / early access to new products,True
+C000286,Champions,30,11,2868.64,0.6472,Medium,1007.25,248.36301369863014,160.74,Minimal Wallet 101; Festive Gift Box 200,Loyalty reward / early access to new products,True
+C000462,Loyal,14,9,2196.21,0.5884,Medium,1105.9099999999999,272.69013698630135,160.45,Handmade Gift Wrap 113; Rustic Scarf 111,Loyalty reward / early access to new products,True
+C000257,Loyal,13,8,1390.01,0.5904,Medium,1093.39,269.60301369863015,159.17,Handmade Gift Wrap 113; Modern Scarf 199,Loyalty reward / early access to new products,True
+C000494,Champions,209,11,2738.18,0.571,Low,1127.48,278.00876712328767,158.74,Handmade Gift Wrap 113; Festive Umbrella 052,Reward + ask for review or referral,False
+C000213,Loyal,16,12,2073.04,0.3796,Low,1686.0,415.7260273972603,157.81,Colourful Christmas Ornament 178; Floral Candle Holder 096,Regular newsletter with recommended products,False
+C000320,Champions,70,14,1482.78,0.6532,High,974.63,240.31972602739725,156.98,Festive Mug 114; Handmade Calendar 033,PRIORITY win-back: personal offer / call from account manager,True
+C000022,At Risk,145,9,1930.3400000000001,0.6051,Medium,1051.69,259.32082191780825,156.92,Handmade Gift Wrap 113; Minimal Scarf 163,Regular newsletter with recommended products,True
+C000044,Champions,84,17,3987.13,0.7131,High,880.62,217.1391780821918,154.84,Floral Soft Toy 081; Vintage Party Banner 063,PRIORITY win-back: personal offer / call from account manager,True
+C000499,Champions,46,13,2352.34,0.5627,Low,1095.82,270.20219178082186,152.04,Handmade Cushion 105; Modern Puzzle 064,Reward + ask for review or referral,False
+C000315,Champions,53,12,1878.96,0.5133,Low,1186.82,292.64054794520547,150.21,Colourful Calendar 084; Vintage Mini Game 094,Reward + ask for review or referral,False
+C000177,Loyal,18,11,3151.31,0.574,Low,1057.7,260.8027397260274,149.7,Handmade Scarf 118; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000350,Loyal,1,14,1960.8,0.6029,Medium,1002.5899999999999,247.21397260273972,149.05,Handmade Gift Wrap 113; Handmade Party Banner 026,Loyalty reward / early access to new products,True
+C000500,At Risk,65,8,2450.58,0.5708,Low,1053.3500000000001,259.73013698630143,148.25,Festive Mug 050; Premium Photo Frame 150,Regular newsletter with recommended products,False
+C000311,Champions,137,15,2001.0,0.5957,Medium,1005.9399999999999,248.03999999999996,147.76,Minimal Photo Frame 157; Colourful Apron 020,Loyalty reward / early access to new products,True
+C000155,At Risk,65,8,1588.75,0.4975,Low,1191.78,293.8635616438356,146.2,Minimal Candle Holder 116; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000377,Champions,45,11,2650.16,0.6805,High,870.65,214.68082191780823,146.09,Modern Soft Toy 165; Colourful Keyring 154,PRIORITY win-back: personal offer / call from account manager,True
+C000199,Champions,88,12,2649.31,0.6284,Medium,939.55,231.66986301369863,145.58,Classic Candle Holder 179; Festive Gift Box 200,Loyalty reward / early access to new products,True
+C000009,Loyal,17,6,2034.42,0.5344,Low,1103.31,272.0490410958904,145.38,Elegant Wall Art 099; Handmade Cutlery Set 126,Regular newsletter with recommended products,False
+C000211,Loyal,21,7,1850.94,0.5793,Low,1013.4,249.8794520547945,144.76,Vintage Gift Box 056; Handmade Wall Art 142,Regular newsletter with recommended products,False
+C000296,Champions,15,17,2496.72,0.8185,High,705.56,173.97369863013697,142.4,Vintage LED Lights 047; Modern Puzzle 064,PRIORITY win-back: personal offer / call from account manager,True
+C000325,Champions,57,10,2465.75,0.589,Medium,957.4000000000001,236.07123287671237,139.05,Colourful Calendar 084; Classic Gift Box 075,Loyalty reward / early access to new products,True
+C000049,Loyal,24,10,1366.59,0.6494,Medium,859.63,211.96356164383562,137.65,Colourful Christmas Ornament 178; Handmade Wall Art 142,Loyalty reward / early access to new products,True
+C000481,Champions,118,11,2168.86,0.482,Low,1152.02,284.0597260273973,136.92,Modern Greeting Card 147; Handmade Calendar 033,Reward + ask for review or referral,False
+C000001,Champions,125,13,2678.41,0.5058,Low,1097.34,270.57698630136986,136.86,Floral Candle Holder 127; Floral Soft Toy 081,Reward + ask for review or referral,False
+C000207,Champions,38,15,1880.95,0.5584,Low,987.2,243.4191780821918,135.93,Floral Candle Holder 127; Handmade Gift Wrap 113,Reward + ask for review or referral,False
+C000160,Champions,28,16,3525.6,0.4764,Low,1154.1200000000001,284.5775342465754,135.57,Handmade Scarf 118; Colourful Calendar 084,Reward + ask for review or referral,False
+C000036,At Risk,53,9,1685.82,0.5714,Low,957.68,236.14027397260273,134.93,Handmade Calendar 033; Classic Gift Box 075,Regular newsletter with recommended products,False
+C000457,Champions,106,18,2766.04,0.6949,High,786.85,194.01780821917808,134.82,Minimal Photo Frame 157; Handmade Gift Wrap 113,PRIORITY win-back: personal offer / call from account manager,True
+C000366,Loyal,7,8,1566.33,0.5637,Low,968.4,238.7835616438356,134.6,Floral Party Banner 017; Rustic Scarf 111,Regular newsletter with recommended products,False
+C000461,Champions,269,10,2940.04,0.6506,Medium,836.15,206.17397260273972,134.14,Handmade Scarf 118; Handmade Gift Wrap 113,Loyalty reward / early access to new products,True
+C000071,Loyal,15,6,1072.41,0.5282,Low,1029.23,253.7827397260274,134.05,Festive Mug 050; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000062,At Risk,204,9,1327.8899999999999,0.7112,High,764.14,188.41808219178083,134.0,Minimal Apron 027; Handmade Scarf 118,Win-back email with discount coupon,True
+C000180,Champions,79,12,4692.27,0.6471,Medium,830.52,204.78575342465754,132.52,Minimal Photo Frame 157; Colourful Party Banner 148,Loyalty reward / early access to new products,True
+C000092,Champions,112,14,2601.71,0.6492,Medium,812.5500000000001,200.35479452054796,130.07,Floral Wall Art 196; Colourful Party Banner 148,Loyalty reward / early access to new products,False
+C000251,At Risk,208,8,3271.48,0.6626,High,794.21,195.83260273972604,129.76,Festive Umbrella 052; Minimal Wallet 101,Win-back email with discount coupon,False
+C000245,Champions,18,15,3105.29,0.6507,Medium,804.31,198.32301369863012,129.05,Colourful Party Banner 148; Modern Soft Toy 165,Loyalty reward / early access to new products,False
+C000342,Champions,38,18,2672.21,0.7804,High,669.28,165.02794520547945,128.79,Minimal Candle Holder 116; Modern Scarf 199,PRIORITY win-back: personal offer / call from account manager,False
+C000497,Loyal,12,12,2412.17,0.6091,Medium,847.1800000000001,208.893698630137,127.24,Modern Gift Box 197; Colourful Christmas Ornament 178,Loyalty reward / early access to new products,False
+C000039,Loyal,22,9,2216.31,0.6447,Medium,798.16,196.80657534246575,126.88,Handmade Scarf 118; Handmade Greeting Card 067,Loyalty reward / early access to new products,False
+C000359,Low Value,58,7,985.32,0.5545,Low,913.4,225.2219178082192,124.89,Modern Cutlery Set 135; Festive Gift Box 200,Cross-sell email with recommended products,False
+C000108,Champions,107,13,3982.74,0.5112,Low,978.39,241.24684931506852,123.33,Minimal Photo Frame 157; Floral Party Banner 017,Reward + ask for review or referral,False
+C000105,Champions,140,12,1893.42,0.5218,Low,955.32,235.55835616438358,122.91,Floral Easter Decoration 131; Rustic Scarf 111,Reward + ask for review or referral,False
+C000175,Loyal,27,10,1265.49,0.6656,High,734.63,181.14164383561643,120.57,Floral Pen Set 083; Floral Easter Decoration 131,PRIORITY win-back: personal offer / call from account manager,False
+C000006,Champions,146,13,3513.06,0.5311,Low,913.4499999999999,225.23424657534247,119.62,Colourful Calendar 084; Handmade Novelty Gift 167,Reward + ask for review or referral,False
+C000356,Champions,121,12,2461.82,0.5473,Low,883.0600000000001,217.74082191780823,119.17,Festive Gift Box 200; Rustic Wall Art 155,Reward + ask for review or referral,False
+C000005,Low Value,193,6,873.58,0.6911,High,690.88,170.35397260273973,117.73,Handmade Gift Wrap 113; Premium Mug 130,Win-back email with discount coupon,False
+C000026,At Risk,296,7,1413.98,0.6527,High,729.22,179.80767123287671,117.36,Premium Pen Set 193; Handmade Cushion 105,Win-back email with discount coupon,False
+C000171,Champions,37,13,3634.29,0.6514,Medium,728.82,179.70904109589043,117.06,Festive Gift Box 200; Floral Party Banner 017,Loyalty reward / early access to new products,False
+C000121,Champions,71,10,3303.32,0.4308,Low,1094.2,269.8027397260274,116.23,Handmade Gift Wrap 113; Rustic Cutlery Set 006,Reward + ask for review or referral,False
+C000338,Champions,84,15,2815.01,0.5604,Low,839.61,207.02712328767123,116.02,Colourful Christmas Ornament 178; Festive Umbrella 052,Reward + ask for review or referral,False
+C000172,Champions,124,14,2534.92,0.6203,Medium,754.02,185.9227397260274,115.33,Colourful Christmas Ornament 178; Floral Soft Toy 081,Loyalty reward / early access to new products,False
+C000215,At Risk,177,6,1413.25,0.6446,Medium,722.5300000000001,178.15808219178084,114.84,Floral Photo Frame 071; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000339,At Risk,160,10,2183.18,0.4938,Low,942.18,232.31835616438354,114.72,Colourful Calendar 084; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000455,At Risk,218,9,1401.12,0.6668,High,694.83,171.32794520547947,114.24,Premium Greeting Card 177; Minimal Scarf 163,Win-back email with discount coupon,False
+C000407,Champions,43,12,2764.44,0.6215,Medium,744.46,183.56547945205483,114.09,Handmade Gift Wrap 113; Floral Party Banner 017,Loyalty reward / early access to new products,False
+C000178,Champions,126,13,2185.99,0.5035,Low,917.0699999999999,226.12684931506845,113.85,Classic Gift Box 075; Festive Mug 114,Reward + ask for review or referral,False
+C000266,Champions,126,10,2526.34,0.6301,Medium,731.34,180.33041095890414,113.63,Modern Gift Box 197; Handmade Calendar 033,Loyalty reward / early access to new products,False
+C000254,Champions,316,10,3159.62,0.7227,High,635.13,156.60739726027396,113.18,Colourful Christmas Ornament 178; Festive Mug 114,PRIORITY win-back: personal offer / call from account manager,False
+C000131,Champions,34,16,3514.71,0.4527,Low,1006.4399999999999,248.16328767123287,112.34,Handmade Gift Wrap 113; Handmade Scarf 118,Reward + ask for review or referral,False
+C000484,Loyal,1,15,2686.62,0.7183,High,630.29,155.41397260273973,111.63,Festive Mug 114; Minimal Scarf 163,PRIORITY win-back: personal offer / call from account manager,False
+C000304,Champions,60,14,2598.59,0.6308,Medium,709.68,174.98958904109588,110.38,Festive Gift Box 200; Rustic Christmas Ornament 108,Loyalty reward / early access to new products,False
+C000093,Champions,15,18,3754.6,0.7706,High,577.51,142.39972602739726,109.73,Floral Soft Toy 081; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,False
+C000241,At Risk,104,8,1847.07,0.5837,Low,759.77,187.3405479452055,109.35,Handmade Scarf 118; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000193,Loyal,19,7,1507.31,0.6196,Medium,714.39,176.1509589041096,109.14,Festive Gift Box 200; Modern Gift Box 197,Loyalty reward / early access to new products,False
+C000159,Champions,67,12,2047.27,0.4631,Low,952.3199999999999,234.81863013698626,108.74,Handmade Gift Wrap 113; Colourful Calendar 084,Reward + ask for review or referral,False
+C000351,Loyal,8,13,2774.44,0.5298,Low,829.54,204.54410958904108,108.37,Modern Soft Toy 165; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000394,At Risk,200,12,1616.14,0.7751,High,565.64,139.47287671232877,108.11,Minimal Party Banner 025; Handmade Gift Box 080,Win-back email with discount coupon,False
+C000146,Loyal,35,12,1816.68,0.5199,Low,831.91,205.1284931506849,106.65,Floral Notebook 011; Classic Candle Holder 179,Regular newsletter with recommended products,False
+C000322,At Risk,97,8,1897.77,0.5676,Low,761.12,187.67342465753424,106.52,Floral Candle Holder 127; Floral Candle Holder 096,Regular newsletter with recommended products,False
+C000303,At Risk,160,9,1234.43,0.6936,High,620.8299999999999,153.0813698630137,106.18,Colourful Christmas Ornament 178; Floral Candle Holder 127,Win-back email with discount coupon,False
+C000133,At Risk,131,10,2081.76,0.4688,Low,914.08,225.3895890410959,105.66,Festive Mug 114; Premium Calendar 103,Regular newsletter with recommended products,False
+C000392,Champions,92,15,2996.5,0.5621,Low,754.88,186.13479452054793,104.63,Handmade Gift Wrap 113; Floral Party Banner 017,Reward + ask for review or referral,False
+C000185,Loyal,27,9,1753.8899999999999,0.543,Low,773.57,190.74328767123288,103.57,Festive Mug 114; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000125,Loyal,7,14,2186.97,0.5407,Low,776.2,191.39178082191782,103.49,Festive Mug 114; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000045,At Risk,159,8,1640.8899999999999,0.5951,Medium,704.4399999999999,173.69753424657532,103.37,Handmade Gift Wrap 113; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000165,Loyal,30,12,1604.99,0.6292,Medium,664.53,163.85671232876712,103.1,Colourful Christmas Ornament 178; Festive Gift Box 200,Loyalty reward / early access to new products,False
+C000443,Loyal,7,6,1245.1399999999999,0.6216,Medium,671.81,165.65178082191778,102.97,Colourful Christmas Ornament 178; Rustic Calendar 054,Loyalty reward / early access to new products,False
+C000298,Champions,116,11,2422.74,0.4204,Low,985.45,242.98767123287672,102.15,Floral Vase 051; Festive Gift Box 200,Reward + ask for review or referral,False
+C000196,At Risk,104,8,1386.29,0.6083,Medium,679.53,167.55534246575343,101.92,Minimal Scarf 149; Handmade Calendar 033,Regular newsletter with recommended products,False
+C000367,Loyal,21,7,2162.93,0.5244,Low,787.6700000000001,194.22,101.85,Colourful Gift Box 128; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000426,Low Value,156,3,1181.1200000000001,0.6309,Medium,651.6,160.66849315068492,101.37,Floral Soft Toy 081; Handmade Gift Wrap 113,Cross-sell email with recommended products,False
+C000312,Champions,125,10,2397.8,0.489,Low,840.0500000000001,207.13561643835615,101.29,Vintage LED Lights 047; Handmade Greeting Card 067,Reward + ask for review or referral,False
+C000450,At Risk,192,7,1985.54,0.6613,High,620.21,152.92849315068494,101.13,Festive Gift Box 200; Handmade Scarf 118,Win-back email with discount coupon,False
+C000488,Champions,70,15,2234.5,0.5255,Low,775.86,191.30794520547943,100.53,Rustic Christmas Ornament 108; Floral Cutlery Set 102,Reward + ask for review or referral,False
+C000414,Loyal,40,11,1540.95,0.5963,Medium,678.1300000000001,167.2101369863014,99.71,Modern LED Lights 145; Floral Soft Toy 081,Loyalty reward / early access to new products,False
+C000293,Champions,203,17,3392.25,0.5748,Low,701.1400000000001,172.88383561643838,99.37,Handmade Gift Wrap 113; Handmade Scarf 118,Reward + ask for review or referral,False
+C000019,At Risk,99,7,1321.46,0.5874,Medium,683.3499999999999,168.49726027397259,98.98,Colourful Christmas Ornament 178; Floral Candle Holder 127,Regular newsletter with recommended products,False
+C000490,At Risk,92,10,1919.93,0.5295,Low,757.4300000000001,186.76356164383566,98.89,Floral Candle Holder 096; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000374,Champions,180,11,2360.69,0.5379,Low,744.2,183.5013698630137,98.71,Minimal Photo Frame 157; Floral Cutlery Set 102,Reward + ask for review or referral,False
+C000127,At Risk,230,6,1352.32,0.6648,High,601.72,148.36931506849317,98.64,Handmade Scarf 118; Festive Gift Box 200,Win-back email with discount coupon,False
+C000380,Champions,128,13,1901.5900000000001,0.5302,Low,752.6,185.57260273972602,98.39,Rustic Scarf 111; Colourful Christmas Ornament 178,Reward + ask for review or referral,False
+C000230,Champions,89,13,1928.48,0.5197,Low,767.28,189.19232876712329,98.32,Handmade Gift Wrap 113; Handmade Vase 188,Reward + ask for review or referral,False
+C000054,At Risk,147,7,1163.39,0.5939,Medium,664.0799999999999,163.74575342465752,97.25,Modern Scarf 199; Vintage Mini Game 094,Regular newsletter with recommended products,False
+C000142,At Risk,56,7,1132.3300000000002,0.5922,Medium,657.8199999999999,162.20219178082192,96.06,Handmade Soft Toy 015; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000243,Champions,91,10,2548.61,0.7081,High,546.37,134.7213698630137,95.4,Minimal Wallet 101; Floral Party Banner 017,PRIORITY win-back: personal offer / call from account manager,False
+C000458,Champions,30,14,2369.32,0.5936,Medium,646.73,159.4676712328767,94.66,Colourful Party Banner 148; Vintage Mini Game 094,Loyalty reward / early access to new products,False
+C000408,Loyal,20,10,2958.75,0.6684,High,572.31,141.11753424657533,94.32,Handmade Gift Wrap 113; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,False
+C000073,Loyal,4,17,2546.54,0.8185,High,466.05,114.91643835616438,94.06,Handmade Gift Wrap 113; Festive Mug 114,PRIORITY win-back: personal offer / call from account manager,False
+C000278,Champions,209,13,2574.1,0.5929,Medium,641.02,158.05972602739726,93.71,Minimal Wallet 101; Handmade Calendar 033,Loyalty reward / early access to new products,False
+C000271,Champions,205,17,5269.41,0.8064,High,469.97,115.88301369863015,93.45,Modern Cutlery Set 135; Handmade Scarf 118,PRIORITY win-back: personal offer / call from account manager,False
+C000321,At Risk,178,8,2243.53,0.4887,Low,774.0,190.84931506849315,93.27,Minimal Photo Frame 157; Floral Vase 051,Regular newsletter with recommended products,False
+C000184,Champions,89,9,2752.85,0.4456,Low,848.47,209.2117808219178,93.22,Colourful Party Banner 148; Modern Cutlery Set 135,Reward + ask for review or referral,False
+C000192,Champions,54,16,2529.17,0.6704,High,561.74,138.5112328767123,92.86,Colourful Christmas Ornament 178; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,False
+C000084,Champions,181,14,3171.68,0.5953,Medium,631.54,155.7221917808219,92.7,Handmade Gift Wrap 113; Floral Cutlery Set 102,Loyalty reward / early access to new products,False
+C000015,Champions,52,11,1944.3400000000001,0.516,Low,727.5600000000001,179.39835616438359,92.57,Festive Gift Box 200; Handmade Novelty Gift 167,Reward + ask for review or referral,False
+C000225,At Risk,187,11,1785.8899999999999,0.5098,Low,735.09,181.2550684931507,92.4,Floral Candle Holder 127; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000456,Champions,157,15,4207.76,0.629,Medium,595.5,146.83561643835617,92.36,Festive Gift Box 200; Handmade Gift Wrap 113,Loyalty reward / early access to new products,False
+C000337,Low Value,46,6,1032.6399999999999,0.6272,Medium,593.14,146.253698630137,91.73,Floral Vase 051; Premium Greeting Card 177,Cross-sell email with recommended products,False
+C000397,Champions,107,10,2157.86,0.5782,Low,637.92,157.2953424657534,90.95,Floral Candle Holder 127; Premium Tote Bag 119,Reward + ask for review or referral,False
+C000028,Loyal,6,10,1462.28,0.6012,Medium,607.1600000000001,149.71068493150688,90.01,Colourful Christmas Ornament 178; Festive Mug 114,Loyalty reward / early access to new products,False
+C000040,Champions,37,12,2249.08,0.5573,Low,648.28,159.8498630136986,89.08,Bright Vase 009; Modern Cutlery Set 135,Reward + ask for review or referral,False
+C000343,Champions,44,14,3106.23,0.6574,High,548.69,135.29342465753427,88.94,Floral Party Banner 017; Handmade Scarf 118,PRIORITY win-back: personal offer / call from account manager,False
+C000153,Low Value,184,6,797.3000000000001,0.552,Low,646.75,159.47260273972603,88.03,Vintage Mini Game 094; Colourful Keyring 154,Cross-sell email with recommended products,False
+C000402,Loyal,6,8,2134.1,0.6297,Medium,557.75,137.52739726027397,86.6,Floral Vase 051; Premium Calendar 103,Loyalty reward / early access to new products,False
+C000017,Loyal,14,10,1233.6,0.5976,Medium,585.57,144.38712328767124,86.29,Vintage Mini Game 094; Modern Soft Toy 165,Loyalty reward / early access to new products,False
+C000466,Champions,107,12,3336.84,0.6066,Medium,573.3000000000001,141.36164383561646,85.75,Handmade Gift Wrap 113; Festive Mug 181,Loyalty reward / early access to new products,False
+C000399,At Risk,83,10,1788.31,0.4893,Low,708.75,174.76027397260273,85.51,Modern Gift Box 197; Festive Mug 114,Regular newsletter with recommended products,False
+C000340,At Risk,146,6,1712.3799999999999,0.5523,Low,622.3299999999999,153.4512328767123,84.75,Colourful Tea Towel 110; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000364,Loyal,16,9,1364.77,0.6318,Medium,541.05,133.40958904109587,84.29,Floral Soft Toy 081; Bright Tote Bag 070,Loyalty reward / early access to new products,False
+C000376,Loyal,42,10,1439.6100000000001,0.5813,Low,585.83,144.45123287671234,83.97,Festive Gift Box 200; Vintage Party Banner 063,Regular newsletter with recommended products,False
+C000176,Low Value,160,4,729.3399999999999,0.5084,Low,666.8,164.41643835616438,83.59,Floral Notebook 011; Rustic Photo Frame 184,Cross-sell email with recommended products,False
+C000371,At Risk,52,7,1429.44,0.5994,Medium,561.7,138.5013698630137,83.02,Vintage Party Banner 063; Floral Soft Toy 081,Regular newsletter with recommended products,False
+C000221,Loyal,18,9,2394.59,0.6933,High,484.94,119.57424657534246,82.9,Colourful Calendar 084; Bright Vase 009,PRIORITY win-back: personal offer / call from account manager,False
+C000216,Loyal,29,9,2282.36,0.5951,Medium,564.37,139.15972602739726,82.81,Rustic Christmas Ornament 108; Minimal Photo Frame 157,Loyalty reward / early access to new products,False
+C000259,Champions,87,14,2518.18,0.6574,High,507.53,125.14438356164382,82.27,Festive Gift Box 200; Minimal Scarf 163,PRIORITY win-back: personal offer / call from account manager,False
+C000299,Champions,161,11,2100.09,0.472,Low,704.96,173.82575342465753,82.05,Floral Soft Toy 081; Minimal Photo Frame 157,Reward + ask for review or referral,False
+C000075,At Risk,180,9,1195.55,0.5257,Low,630.16,155.38191780821916,81.68,Handmade Gift Wrap 113; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000003,Loyal,6,13,1913.27,0.5434,Low,608.1,149.94246575342467,81.48,Handmade Scarf 118; Bright Notebook 073,Regular newsletter with recommended products,False
+C000352,At Risk,90,8,1708.44,0.5891,Medium,559.54,137.96876712328768,81.28,Colourful Party Banner 148; Minimal Wallet 101,Regular newsletter with recommended products,False
+C000390,Champions,136,11,2666.37,0.5989,Medium,545.18,134.42794520547943,80.51,Handmade Gift Wrap 113; Vintage Party Banner 063,Loyalty reward / early access to new products,False
+C000480,Low Value,18,6,778.78,0.6017,Medium,541.46,133.51068493150686,80.33,Floral Cutlery Set 102; Premium Greeting Card 169,Cross-sell email with recommended products,False
+C000361,At Risk,66,7,1397.46,0.57,Low,569.9,140.52328767123288,80.1,Minimal Wallet 101; Handmade Scarf 118,Regular newsletter with recommended products,False
+C000065,Champions,185,13,2244.87,0.5645,Low,573.38,141.3813698630137,79.81,Festive Mug 114; Floral Candle Holder 127,Reward + ask for review or referral,False
+C000263,Champions,45,16,2678.83,0.5796,Low,556.3,137.1698630136986,79.5,Handmade Cushion 105; Modern Scarf 199,Reward + ask for review or referral,False
+C000136,At Risk,68,9,1663.71,0.5865,Medium,548.38,135.21698630136984,79.3,Handmade Vase 188; Floral Candle Holder 127,Regular newsletter with recommended products,False
+C000413,Champions,46,14,1784.37,0.5194,Low,613.21,151.20246575342466,78.53,Handmade Vase 188; Festive Gift Box 200,Reward + ask for review or referral,False
+C000310,Loyal,35,8,1548.3799999999999,0.5981,Medium,531.54,131.06465753424658,78.39,Minimal Photo Frame 157; Handmade Gift Wrap 113,Loyalty reward / early access to new products,False
+C000314,Champions,112,12,1746.79,0.5054,Low,628.75,155.03424657534248,78.35,Modern Soft Toy 165; Floral Photo Frame 071,Reward + ask for review or referral,False
+C000370,Loyal,33,9,2454.88,0.6835,High,463.7,114.33698630136986,78.15,Handmade Scarf 118; Handmade Gift Box 080,PRIORITY win-back: personal offer / call from account manager,False
+C000381,Champions,216,13,2739.2,0.5318,Low,595.6899999999999,146.88246575342464,78.11,Handmade Scarf 118; Modern Gift Box 086,Reward + ask for review or referral,False
+C000255,Champions,27,12,2825.07,0.6965,High,454.07,111.96246575342467,77.98,Minimal Wallet 101; Handmade Christmas Ornament 002,PRIORITY win-back: personal offer / call from account manager,False
+C000122,Loyal,27,8,2622.9500000000003,0.6743,High,467.84000000000003,115.3578082191781,77.79,Rustic Photo Frame 184; Floral Candle Holder 127,PRIORITY win-back: personal offer / call from account manager,False
+C000264,Low Value,67,4,820.77,0.4933,Low,638.98,157.55671232876713,77.72,Minimal Candle Holder 116; Rustic Wallet 136,Cross-sell email with recommended products,False
+C000398,Champions,65,11,2679.44,0.6677,High,471.99,116.38109589041096,77.71,Colourful Christmas Ornament 178; Modern Cutlery Set 135,PRIORITY win-back: personal offer / call from account manager,False
+C000209,Loyal,3,9,1099.03,0.6829,High,460.90999999999997,113.6490410958904,77.61,Premium Scarf 195; Minimal Photo Frame 157,PRIORITY win-back: personal offer / call from account manager,False
+C000295,Champions,40,11,2054.1,0.4435,Low,707.91,174.5531506849315,77.41,Minimal Candle Holder 116; Handmade Gift Wrap 113,Reward + ask for review or referral,False
+C000401,Low Value,236,8,862.9100000000001,0.6437,Medium,487.45,120.19315068493151,77.37,Minimal Candle Holder 116; Colourful Notebook 172,Cross-sell email with recommended products,False
+C000208,Champions,138,10,2321.12,0.5122,Low,607.54,149.80438356164385,76.73,Festive Gift Box 200; Minimal Wallet 101,Reward + ask for review or referral,False
+C000253,At Risk,233,9,1963.54,0.581,Low,525.61,129.60246575342467,75.3,Floral Soft Toy 081; Minimal Candle Holder 116,Regular newsletter with recommended products,False
+C000427,Champions,138,14,3883.88,0.5372,Low,562.1700000000001,138.61726027397262,74.47,Minimal Photo Frame 157; Handmade Calendar 033,Reward + ask for review or referral,False
+C000400,Loyal,5,8,1107.05,0.5758,Low,519.36,128.0613698630137,73.74,Festive Gift Box 200; Handmade Vase 188,Regular newsletter with recommended products,False
+C000302,Loyal,43,11,1518.44,0.5923,Medium,501.99,123.77835616438355,73.31,Festive Mug 114; Handmade Calendar 033,Loyalty reward / early access to new products,False
+C000169,At Risk,85,11,1606.29,0.5679,Low,514.21,126.79150684931507,72.0,Minimal Candle Holder 116; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000210,At Risk,189,10,1880.01,0.5026,Low,573.17,141.3295890410959,71.03,Minimal Party Banner 061; Premium Pen Set 193,Regular newsletter with recommended products,False
+C000323,Low Value,359,5,1000.41,0.6905,High,413.67,102.00082191780822,70.43,Floral Soft Toy 081; Festive Gift Box 200,Win-back email with discount coupon,False
+C000217,Champions,157,13,3246.2200000000003,0.5876,Medium,484.8,119.53972602739726,70.24,Handmade Calendar 033; Colourful Christmas Ornament 178,Loyalty reward / early access to new products,False
+C000477,Loyal,48,10,1470.19,0.5868,Medium,478.66999999999996,118.02821917808218,69.26,Colourful Christmas Ornament 178; Minimal Candle Holder 116,Loyalty reward / early access to new products,False
+C000200,Champions,268,16,3547.71,0.5871,Medium,478.07,117.88027397260275,69.21,Vintage LED Lights 047; Rustic Calendar 054,Loyalty reward / early access to new products,False
+C000476,Champions,12,16,3592.17,0.6323,Medium,443.81,109.43260273972604,69.19,Minimal Photo Frame 157; Modern Soft Toy 165,Loyalty reward / early access to new products,False
+C000289,Champions,59,11,2063.3,0.4637,Low,601.5,148.31506849315068,68.77,Handmade Gift Wrap 113; Classic Candle Holder 179,Reward + ask for review or referral,False
+C000405,Champions,102,15,2603.6800000000003,0.6184,Medium,449.1,110.73698630136987,68.48,Colourful Christmas Ornament 178; Festive Mug 114,Loyalty reward / early access to new products,False
+C000218,Loyal,10,11,2109.76,0.5406,Low,510.49,125.87424657534247,68.05,Modern Soft Toy 165; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000139,Low Value,103,6,876.38,0.597,Medium,460.21,113.4764383561644,67.75,Festive Mug 114; Vintage Mini Game 094,Cross-sell email with recommended products,False
+C000007,At Risk,218,7,1214.66,0.6664,High,412.08000000000004,101.60876712328768,67.71,Colourful Calendar 084; Festive Mug 050,Win-back email with discount coupon,False
+C000395,Low Value,43,7,926.55,0.5195,Low,526.87,129.9131506849315,67.49,Vintage LED Lights 047; Minimal Scarf 149,Cross-sell email with recommended products,False
+C000493,At Risk,52,7,1754.3400000000001,0.6158,Medium,441.62000000000006,108.89260273972603,67.06,Minimal Scarf 163; Elegant Gift Wrap 175,Regular newsletter with recommended products,False
+C000273,Low Value,54,5,965.69,0.4352,Low,624.14,153.89753424657533,66.98,Floral Vase 051; Festive Gift Box 200,Cross-sell email with recommended products,False
+C000308,At Risk,98,8,1368.29,0.6046,Medium,449.11,110.73945205479453,66.95,Modern LED Lights 030; Festive Umbrella 052,Regular newsletter with recommended products,False
+C000412,At Risk,290,9,1208.1100000000001,0.6331,Medium,426.85,105.25068493150685,66.63,Minimal Photo Frame 157; Premium Scarf 195,Regular newsletter with recommended products,False
+C000179,Champions,95,12,1854.89,0.5341,Low,505.4,124.61917808219178,66.56,Floral Soft Toy 081; Colourful Christmas Ornament 178,Reward + ask for review or referral,False
+C000220,Champions,272,14,3326.09,0.775,High,345.65,85.22876712328767,66.05,Colourful Apron 020; Vintage Party Banner 063,PRIORITY win-back: personal offer / call from account manager,False
+C000170,At Risk,181,9,2316.88,0.5771,Low,463.41,114.2654794520548,65.94,Modern Puzzle 064; Modern Greeting Card 121,Regular newsletter with recommended products,False
+C000468,Low Value,18,5,966.88,0.4479,Low,593.27,146.2857534246575,65.52,Handmade Gift Wrap 113; Handmade Scarf 118,Cross-sell email with recommended products,False
+C000226,Low Value,133,7,894.14,0.5408,Low,489.16,120.61479452054795,65.23,Handmade Gift Wrap 113; Rustic Scarf 111,Cross-sell email with recommended products,False
+C000011,Champions,84,13,1919.51,0.5534,Low,475.51,117.24904109589042,64.89,Floral Soft Toy 081; Festive Mug 181,Reward + ask for review or referral,False
+C000240,Champions,40,11,2591.2,0.6962,High,376.52,92.84054794520547,64.64,Modern Gift Box 197; Handmade Scarf 118,PRIORITY win-back: personal offer / call from account manager,False
+C000141,At Risk,139,9,1219.08,0.6675,High,390.86,96.37643835616439,64.33,Modern Soft Toy 165; Vintage Mini Game 094,Win-back email with discount coupon,False
+C000135,Loyal,34,11,1755.4,0.4971,Low,523.66,129.12164383561642,64.19,Elegant Wall Art 099; Handmade Wall Art 142,Regular newsletter with recommended products,False
+C000483,Loyal,15,12,2411.07,0.5966,Medium,433.71,106.94219178082191,63.8,Modern LED Lights 030; Colourful Apron 020,Loyalty reward / early access to new products,False
+C000446,Loyal,29,10,1214.95,0.5519,Low,468.26,115.4613698630137,63.72,Colourful Party Banner 148; Handmade Greeting Card 067,Regular newsletter with recommended products,False
+C000353,Champions,191,11,2170.44,0.5056,Low,501.19,123.58109589041095,62.48,Vintage Mini Game 094; Handmade Calendar 033,Reward + ask for review or referral,False
+C000316,At Risk,68,11,1473.81,0.6145,Medium,410.35,101.18219178082192,62.18,Minimal Scarf 163; Festive Mug 114,Regular newsletter with recommended products,False
+C000056,Champions,116,12,1806.08,0.532,Low,471.31,116.21342465753425,61.83,Handmade Scarf 118; Floral Candle Holder 127,Reward + ask for review or referral,False
+C000232,Champions,64,11,1934.8600000000001,0.5058,Low,495.09000000000003,122.07698630136989,61.75,Floral Soft Toy 081; Floral Wall Art 196,Reward + ask for review or referral,False
+C000157,Low Value,267,6,1132.75,0.589,Medium,424.41,104.64904109589041,61.64,Handmade Scarf 118; Colourful Puzzle 088,Cross-sell email with recommended products,False
+C000346,Low Value,269,6,647.67,0.5856,Medium,423.61,104.45178082191781,61.17,Premium Calendar 103; Floral Party Banner 017,Cross-sell email with recommended products,False
+C000204,Low Value,57,7,880.37,0.63,Medium,392.96000000000004,96.89424657534246,61.04,Colourful Christmas Ornament 178; Vintage LED Lights 047,Cross-sell email with recommended products,False
+C000069,At Risk,224,8,2201.95,0.583,Low,415.52,102.45698630136985,59.73,Festive Mug 181; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000421,At Risk,105,6,1445.29,0.5763,Low,416.87,102.78986301369864,59.24,Floral Soft Toy 081; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000101,At Risk,141,10,1019.89,0.5326,Low,448.81,110.6654794520548,58.94,Rustic Wall Art 155; Minimal Party Banner 061,Regular newsletter with recommended products,False
+C000228,Loyal,24,8,1756.47,0.6231,Medium,381.83,94.14986301369862,58.66,Minimal Photo Frame 157; Floral Party Banner 017,Loyalty reward / early access to new products,False
+C000260,Loyal,4,15,1116.31,0.7828,High,299.35,73.8123287671233,57.78,Handmade Gift Wrap 113; Floral Photo Frame 071,PRIORITY win-back: personal offer / call from account manager,False
+C000013,Champions,126,13,1457.75,0.658,High,355.46,87.6476712328767,57.67,Festive Mug 114; Handmade Scarf 118,PRIORITY win-back: personal offer / call from account manager,False
+C000382,Loyal,5,12,2594.98,0.6738,High,347.08,85.58136986301369,57.66,Handmade Cushion 039; Handmade Calendar 033,PRIORITY win-back: personal offer / call from account manager,False
+C000238,At Risk,172,10,2280.02,0.5122,Low,456.38,112.53205479452053,57.64,Handmade Gift Wrap 113; Floral Photo Frame 071,Regular newsletter with recommended products,False
+C000201,At Risk,107,9,1137.09,0.5553,Low,419.27,103.38164383561643,57.41,Floral Party Banner 017; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000357,Champions,39,17,1939.31,0.6448,Medium,360.14,88.80164383561643,57.26,Floral Photo Frame 071; Vintage Party Banner 063,Loyalty reward / early access to new products,False
+C000318,Champions,80,11,2284.02,0.4962,Low,466.89,115.12356164383561,57.12,Modern Soft Toy 165; Festive Gift Box 200,Reward + ask for review or referral,False
+C000270,At Risk,47,9,1189.72,0.5826,Low,397.21,97.94219178082191,57.06,Handmade Greeting Card 067; Minimal Candle Holder 116,Regular newsletter with recommended products,False
+C000277,Champions,156,11,2338.25,0.5245,Low,440.23,108.54986301369864,56.93,Handmade Gift Wrap 113; Vintage Gift Box 056,Reward + ask for review or referral,False
+C000439,At Risk,47,9,982.63,0.5197,Low,443.41999999999996,109.33643835616436,56.82,Rustic Gift Box 129; Festive Easter Decoration 082,Regular newsletter with recommended products,False
+C000107,At Risk,167,12,1105.76,0.7525,High,303.26,74.77643835616438,56.27,Handmade Scarf 118; Rustic Christmas Ornament 108,Win-back email with discount coupon,False
+C000095,At Risk,201,10,1775.0900000000001,0.4122,Low,548.56,135.26136986301367,55.75,Festive Mug 114; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000030,Champions,55,11,2541.07,0.6171,Medium,366.21000000000004,90.29835616438356,55.72,Handmade Gift Wrap 113; Festive Gift Box 200,Loyalty reward / early access to new products,False
+C000123,Loyal,30,10,1920.92,0.4505,Low,495.23,122.11150684931508,55.01,Floral Notebook 011; Colourful Party Banner 148,Regular newsletter with recommended products,False
+C000434,Champions,181,10,2555.01,0.6574,High,338.0,83.34246575342466,54.79,Floral Soft Toy 081; Minimal Wallet 101,PRIORITY win-back: personal offer / call from account manager,False
+C000425,Champions,61,15,2227.35,0.5061,Low,433.0,106.76712328767124,54.03,Colourful Calendar 084; Handmade Gift Wrap 113,Reward + ask for review or referral,False
+C000242,At Risk,114,10,2025.69,0.5028,Low,432.53999999999996,106.65369863013699,53.63,Floral Photo Frame 071; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000031,Low Value,206,6,773.56,0.5973,Medium,361.40999999999997,89.11479452054795,53.23,Floral Photo Frame 071; Colourful Tea Towel 110,Cross-sell email with recommended products,False
+C000037,Champions,31,12,2664.13,0.5345,Low,402.75,99.3082191780822,53.08,Floral Cutlery Set 102; Colourful Calendar 084,Reward + ask for review or referral,False
+C000256,Low Value,124,5,609.4300000000001,0.5849,Medium,364.70000000000005,89.9260273972603,52.6,Handmade Scarf 118; Floral Candle Holder 127,Cross-sell email with recommended products,False
+C000464,At Risk,168,11,1772.92,0.4453,Low,476.29999999999995,117.44383561643834,52.3,Handmade Gift Wrap 113; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000422,Loyal,3,8,702.44,0.6369,Medium,331.58,81.75945205479451,52.07,Festive Mug 114; Rustic Photo Frame 184,Loyalty reward / early access to new products,False
+C000385,Loyal,2,16,2465.33,0.7425,High,283.68,69.94849315068494,51.94,Festive Mug 114; Colourful Calendar 084,PRIORITY win-back: personal offer / call from account manager,False
+C000002,Champions,347,13,2559.0299999999997,0.5823,Low,356.47999999999996,87.89917808219177,51.18,Handmade Scarf 118; Colourful Apron 020,Reward + ask for review or referral,False
+C000239,Champions,30,14,2274.93,0.5612,Low,363.54999999999995,89.64246575342464,50.31,Floral Soft Toy 081; Rustic Scarf 111,Reward + ask for review or referral,False
+C000034,Champions,118,12,2770.39,0.6138,Medium,328.84999999999997,81.08630136986301,49.77,Festive Mug 114; Colourful Calendar 084,Loyalty reward / early access to new products,False
+C000233,Champions,26,15,2342.48,0.6304,Medium,319.81,78.85726027397261,49.71,Festive Gift Box 200; Colourful Christmas Ornament 178,Loyalty reward / early access to new products,False
+C000070,Loyal,5,12,2592.79,0.7241,High,277.53999999999996,68.4345205479452,49.55,Minimal Candle Holder 116; Elegant Scarf 107,PRIORITY win-back: personal offer / call from account manager,False
+C000096,Low Value,167,7,694.11,0.5206,Low,385.03,94.93890410958903,49.43,Premium Scarf 195; Festive Mug 114,Cross-sell email with recommended products,False
+C000076,At Risk,139,7,1424.4,0.5776,Low,345.26,85.13260273972602,49.17,Modern Cutlery Set 135; Modern Gift Box 197,Regular newsletter with recommended products,False
+C000294,At Risk,65,7,1161.76,0.5922,Medium,334.8,82.55342465753425,48.89,Festive Gift Box 200; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000396,Champions,127,11,1913.94,0.4643,Low,426.17,105.08301369863014,48.79,Handmade Gift Wrap 113; Modern Gift Box 197,Reward + ask for review or referral,False
+C000334,Champions,33,12,2587.6,0.6738,High,292.87,72.2145205479452,48.66,Floral Soft Toy 081; Handmade Gift Wrap 113,PRIORITY win-back: personal offer / call from account manager,False
+C000467,Low Value,221,9,633.5699999999999,0.7311,High,269.56,66.4668493150685,48.59,Rustic Wall Art 155; Handmade Vase 188,Win-back email with discount coupon,False
+C000083,Champions,39,13,2137.19,0.5229,Low,376.33,92.79369863013697,48.52,Handmade Gift Wrap 113; Festive Gift Box 200,Reward + ask for review or referral,False
+C000491,Champions,82,18,1944.82,0.5885,Medium,331.27,81.68301369863013,48.07,Handmade Cushion 039; Festive Gift Box 200,Loyalty reward / early access to new products,False
+C000389,Low Value,54,7,934.21,0.5,Low,388.38,95.76493150684931,47.88,Handmade Scarf 118; Handmade Calendar 033,Cross-sell email with recommended products,False
+C000158,At Risk,161,11,1297.77,0.6073,Medium,319.02,78.66246575342466,47.77,Handmade Gift Wrap 113; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000306,Low Value,263,5,579.11,0.6683,High,289.62,71.41315068493151,47.73,Handmade Gift Wrap 113; Floral Candle Holder 127,Win-back email with discount coupon,False
+C000279,Champions,49,12,1996.3600000000001,0.5107,Low,375.5,92.58904109589041,47.29,Floral Party Banner 017; Vintage Gift Box 056,Reward + ask for review or referral,False
+C000307,Loyal,41,11,1840.04,0.5091,Low,373.24,92.0317808219178,46.85,Festive Gift Box 200; Floral Party Banner 017,Regular newsletter with recommended products,False
+C000424,Low Value,109,7,869.11,0.5737,Low,325.38,80.23068493150686,46.03,Rustic Christmas Ornament 108; Floral Candle Holder 096,Cross-sell email with recommended products,False
+C000415,At Risk,131,11,1812.23,0.5389,Low,340.53999999999996,83.96876712328766,45.25,Festive Mug 114; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000161,At Risk,132,9,2234.04,0.5801,Low,314.01,77.42712328767122,44.92,Handmade Cushion 105; Floral Vase 051,Regular newsletter with recommended products,False
+C000362,At Risk,227,10,2140.89,0.5125,Low,352.39,86.89068493150684,44.53,Colourful Calendar 084; Premium Calendar 103,Regular newsletter with recommended products,False
+C000297,Low Value,198,4,910.0500000000001,0.4695,Low,379.36,93.54082191780822,43.92,Festive Gift Box 200; Festive Mug 050,Cross-sell email with recommended products,False
+C000433,Loyal,45,10,1626.96,0.5502,Low,323.03999999999996,79.65369863013699,43.83,Handmade Gift Wrap 113; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000435,At Risk,79,9,916.51,0.4966,Low,357.34000000000003,88.11123287671234,43.76,Premium Greeting Card 177; Modern LED Lights 030,Regular newsletter with recommended products,False
+C000387,At Risk,124,10,1244.33,0.612,Medium,289.52,71.38849315068492,43.69,Handmade Gift Wrap 113; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000492,At Risk,76,9,2029.3799999999999,0.597,Medium,296.54,73.11945205479452,43.65,Handmade Gift Wrap 113; Floral Notebook 011,Regular newsletter with recommended products,False
+C000214,Champions,99,11,3161.9300000000003,0.5331,Low,331.67,81.78164383561645,43.6,Handmade Calendar 033; Modern LED Lights 030,Reward + ask for review or referral,False
+C000119,At Risk,171,10,1313.35,0.6086,Medium,286.7,70.69315068493151,43.02,Handmade Gift Wrap 113; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000068,Champions,75,11,2492.01,0.6698,High,259.77,64.05287671232877,42.9,Floral Photo Frame 071; Vintage Gift Box 056,PRIORITY win-back: personal offer / call from account manager,False
+C000112,At Risk,354,11,1826.72,0.3694,Low,470.92999999999995,116.11972602739725,42.89,Modern Gift Box 086; Classic Christmas Ornament 001,Regular newsletter with recommended products,False
+C000393,Champions,37,10,2996.07,0.6538,High,266.0,65.58904109589041,42.88,Colourful Christmas Ornament 178; Handmade Calendar 033,PRIORITY win-back: personal offer / call from account manager,False
+C000120,Low Value,92,6,968.75,0.4899,Low,351.99,86.79205479452055,42.52,Bright Storage Jar 060; Colourful Calendar 084,Cross-sell email with recommended products,False
+C000067,Loyal,15,10,1252.54,0.6037,Medium,284.07,70.04465753424657,42.29,Colourful Calendar 084; Handmade Gift Wrap 113,Loyalty reward / early access to new products,False
+C000151,At Risk,100,7,1360.57,0.6304,Medium,271.53,66.95260273972602,42.21,Handmade Party Banner 115; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000300,Champions,48,11,1818.74,0.5091,Low,336.09,82.87150684931507,42.19,Handmade Calendar 033; Festive Mug 114,Reward + ask for review or referral,False
+C000191,At Risk,62,10,1666.3400000000001,0.5414,Low,314.95000000000005,77.65890410958905,42.04,Festive Umbrella 052; Handmade Scarf 118,Regular newsletter with recommended products,False
+C000313,At Risk,333,8,1204.38,0.5732,Low,292.94,72.23178082191781,41.4,Floral Wall Art 196; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000448,Champions,151,14,2437.09,0.5748,Low,291.88,71.97041095890411,41.37,Festive Gift Box 200; Vintage LED Lights 047,Reward + ask for review or referral,False
+C000453,Loyal,22,11,1368.5,0.6043,Medium,276.4,68.15342465753423,41.19,Vintage LED Lights 047; Premium Greeting Card 177,Loyalty reward / early access to new products,False
+C000145,Loyal,3,13,2221.19,0.4915,Low,334.78000000000003,82.54849315068495,40.57,Handmade Calendar 033; Festive Christmas Ornament 013,Regular newsletter with recommended products,False
+C000444,Champions,186,18,2357.7599999999998,0.582,Low,277.62,68.45424657534247,39.84,Festive Gift Box 200; Handmade Gift Wrap 113,Reward + ask for review or referral,False
+C000147,Champions,78,11,1808.6999999999998,0.5009,Low,317.11,78.19150684931508,39.17,Colourful Calendar 084; Handmade Vase 188,Reward + ask for review or referral,False
+C000360,At Risk,200,9,1478.85,0.6286,Medium,249.07,61.4145205479452,38.61,Modern Soft Toy 165; Colourful Party Banner 148,Regular newsletter with recommended products,False
+C000372,Loyal,16,11,1957.06,0.5175,Low,301.7,74.3917808219178,38.5,Elegant Scarf 107; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000202,Low Value,267,5,536.25,0.5088,Low,305.02,75.2104109589041,38.27,Festive Mug 114; Vintage Mini Game 094,Cross-sell email with recommended products,False
+C000058,Loyal,24,8,1294.79,0.6552,High,236.22,58.24602739726027,38.16,Colourful Calendar 084; Floral Soft Toy 081,PRIORITY win-back: personal offer / call from account manager,False
+C000358,At Risk,98,11,1573.02,0.5621,Low,273.23,67.37178082191781,37.87,Handmade Scarf 118; Handmade Christmas Ornament 002,Regular newsletter with recommended products,False
+C000152,Champions,161,10,2366.45,0.5888,Medium,260.57,64.25013698630137,37.83,Minimal Candle Holder 116; Premium Greeting Card 177,Loyalty reward / early access to new products,False
+C000465,Loyal,37,13,819.6,0.5177,Low,295.86,72.95178082191781,37.77,Rustic Christmas Ornament 108; Handmade Easter Decoration 191,Regular newsletter with recommended products,False
+C000437,Loyal,20,12,2109.93,0.533,Low,281.45,69.3986301369863,36.99,Modern Scarf 041; Festive Mug 181,Regular newsletter with recommended products,False
+C000345,Loyal,12,11,2865.63,0.5718,Low,261.84,64.56328767123287,36.92,Rustic Scarf 111; Floral Easter Decoration 131,Regular newsletter with recommended products,False
+C000331,Low Value,176,6,1107.73,0.4976,Low,296.37,73.07753424657534,36.36,Handmade Cutlery Set 126; Colourful Christmas Ornament 178,Cross-sell email with recommended products,False
+C000126,Low Value,113,8,775.09,0.5714,Low,254.54000000000002,62.76328767123288,35.86,Handmade Gift Wrap 113; Handmade Scarf 118,Cross-sell email with recommended products,False
+C000409,At Risk,348,8,2080.78,0.4272,Low,340.38,83.92931506849315,35.85,Modern Scarf 199; Floral Soft Toy 081,Regular newsletter with recommended products,False
+C000064,Champions,72,11,1730.32,0.5262,Low,274.3,67.63561643835617,35.59,Rustic Christmas Ornament 108; Modern Gift Box 086,Reward + ask for review or referral,False
+C000388,Champions,52,10,2536.79,0.7188,High,200.06,49.329863013698635,35.46,Handmade Calendar 033; Colourful Tea Towel 110,PRIORITY win-back: personal offer / call from account manager,False
+C000473,At Risk,117,9,1307.87,0.6683,High,214.87,52.98164383561644,35.41,Colourful Christmas Ornament 178; Vintage Party Banner 063,Win-back email with discount coupon,False
+C000419,Champions,210,11,2608.11,0.7077,High,202.2,49.85753424657534,35.28,Minimal Candle Holder 116; Handmade Calendar 033,PRIORITY win-back: personal offer / call from account manager,False
+C000252,At Risk,235,9,1246.69,0.7098,High,200.89,49.5345205479452,35.16,Handmade Easter Decoration 191; Handmade Cushion 105,Win-back email with discount coupon,False
+C000087,Low Value,347,4,436.09000000000003,0.6211,Medium,228.42,56.32273972602739,34.98,Modern Soft Toy 165; Festive Calendar 093,Cross-sell email with recommended products,False
+C000445,Low Value,145,7,722.74,0.5834,Low,241.44,59.533150684931506,34.73,Handmade Gift Wrap 113; Vintage Party Banner 063,Cross-sell email with recommended products,False
+C000326,At Risk,76,9,1141.65,0.5574,Low,249.48999999999998,61.51808219178082,34.29,Modern Gift Box 197; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000265,At Risk,154,6,1621.8600000000001,0.5249,Low,263.05,64.86164383561643,34.05,Handmade Calendar 033; Festive Mug 114,Regular newsletter with recommended products,False
+C000489,At Risk,247,9,1604.32,0.5876,Medium,234.72000000000003,57.87616438356165,34.01,Colourful Calendar 084; Premium Mug 130,Regular newsletter with recommended products,False
+C000287,At Risk,133,8,2159.11,0.4939,Low,273.95,67.54931506849314,33.36,Colourful Apron 020; Premium Calendar 103,Regular newsletter with recommended products,False
+C000369,At Risk,40,7,1466.77,0.6275,Medium,211.85999999999999,52.23945205479451,32.78,Modern Gift Box 086; Floral Candle Holder 127,Regular newsletter with recommended products,False
+C000328,At Risk,207,9,2102.08,0.611,Medium,216.92,53.48712328767123,32.68,Festive Umbrella 052; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000020,Low Value,284,8,689.13,0.7462,High,175.60999999999999,43.301095890410956,32.31,Rustic Scarf 111; Festive Tea Towel 190,Win-back email with discount coupon,False
+C000156,Loyal,27,10,2367.74,0.5894,Medium,221.05,54.50547945205479,32.13,Festive Mug 114; Minimal Wallet 101,Loyalty reward / early access to new products,False
+C000189,At Risk,67,9,1010.54,0.5778,Low,221.95,54.727397260273975,31.62,Modern Soft Toy 165; Colourful Party Banner 148,Regular newsletter with recommended products,False
+C000341,At Risk,153,9,2263.67,0.5307,Low,241.4,59.52328767123288,31.59,Premium Greeting Card 177; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000237,At Risk,268,9,1637.0700000000002,0.592,Medium,215.79999999999998,53.21095890410959,31.5,Festive Gift Box 200; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000329,Champions,235,14,2176.04,0.424,Low,300.28999999999996,74.04410958904108,31.39,Premium Greeting Card 177; Floral Candle Holder 127,Reward + ask for review or referral,False
+C000167,Loyal,15,8,1645.25,0.6256,Medium,203.32,50.13369863013698,31.36,Premium Tote Bag 119; Handmade Calendar 033,Loyalty reward / early access to new products,False
+C000090,At Risk,359,12,1004.78,0.8559,High,147.54,36.379726027397254,31.14,Minimal Candle Holder 116; Modern Wall Art 036,Win-back email with discount coupon,False
+C000355,Champions,239,15,2338.62,0.4961,Low,254.18,62.67452054794521,31.09,Festive Gift Box 200; Modern Soft Toy 165,Reward + ask for review or referral,False
+C000349,Low Value,182,5,1083.65,0.5583,Low,222.89999999999998,54.96164383561643,30.69,Vintage Mini Game 094; Premium Calendar 103,Cross-sell email with recommended products,False
+C000222,Low Value,99,5,658.03,0.5284,Low,232.31,57.281917808219184,30.27,Colourful Christmas Ornament 178; Elegant Soft Toy 146,Cross-sell email with recommended products,False
+C000335,At Risk,71,10,751.02,0.6687,High,183.37,45.214520547945206,30.23,Handmade Wall Art 142; Bright Storage Jar 060,Win-back email with discount coupon,False
+C000283,Low Value,238,5,603.69,0.6162,Medium,194.32,47.9145205479452,29.52,Vintage LED Lights 047; Floral Keyring 186,Cross-sell email with recommended products,False
+C000378,At Risk,110,7,1679.6399999999999,0.5996,Medium,197.46,48.688767123287676,29.19,Festive Gift Box 200; Handmade Calendar 033,Regular newsletter with recommended products,False
+C000066,Loyal,27,9,1422.81,0.5605,Low,208.08999999999997,51.309863013698624,28.76,Colourful Christmas Ornament 178; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000417,Champions,115,13,2513.21,0.6392,Medium,182.07,44.89397260273972,28.7,Colourful Party Banner 148; Handmade Cushion 105,Loyalty reward / early access to new products,False
+C000197,Low Value,203,7,682.84,0.6915,High,167.95,41.412328767123284,28.64,Festive Gift Box 200; Festive Mug 114,Win-back email with discount coupon,False
+C000383,At Risk,224,12,1473.29,0.7547,High,152.24,37.5386301369863,28.33,Colourful Calendar 084; Festive Mug 050,Win-back email with discount coupon,False
+C000332,Champions,97,13,2137.31,0.4601,Low,249.48,61.51561643835617,28.3,Colourful Calendar 084; Floral Photo Frame 071,Reward + ask for review or referral,False
+C000100,At Risk,57,9,920.41,0.6013,Medium,189.85999999999999,46.81479452054794,28.15,Minimal Candle Holder 116; Handmade Scarf 118,Regular newsletter with recommended products,False
+C000288,At Risk,124,11,1485.25,0.5271,Low,214.8,52.964383561643835,27.92,Colourful Christmas Ornament 178; Handmade Scarf 118,Regular newsletter with recommended products,False
+C000162,Champions,90,11,2563.82,0.6107,Medium,185.32999999999998,45.69780821917807,27.91,Handmade Gift Wrap 113; Minimal Photo Frame 157,Loyalty reward / early access to new products,False
+C000281,At Risk,114,11,1579.86,0.5763,Low,193.32,47.66794520547945,27.47,Festive Umbrella 052; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000166,At Risk,151,9,781.2,0.7432,High,149.55,36.87534246575343,27.41,Festive Mug 114; Colourful Calendar 084,Win-back email with discount coupon,False
+C000181,Champions,51,12,2123.2,0.4928,Low,225.06,55.49424657534247,27.35,Handmade Gift Wrap 113; Modern Wall Art 036,Reward + ask for review or referral,False
+C000442,Loyal,40,9,1066.78,0.5515,Low,201.09000000000003,49.583835616438364,27.35,Modern Soft Toy 165; Modern Scarf 041,Regular newsletter with recommended products,False
+C000102,Champions,205,15,3267.49,0.7955,High,139.16,34.31342465753425,27.3,Elegant Scarf 107; Rustic Calendar 054,PRIORITY win-back: personal offer / call from account manager,False
+C000085,Loyal,32,8,1686.41,0.6056,Medium,181.10000000000002,44.65479452054795,27.04,Minimal Candle Holder 116; Colourful Christmas Ornament 178,Loyalty reward / early access to new products,False
+C000416,Loyal,14,10,1392.1499999999999,0.5663,Low,193.68,47.75671232876712,27.04,Floral Candle Holder 127; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000336,Low Value,358,4,1340.75,0.6313,Medium,170.44,42.02630136986301,26.53,Handmade Calendar 033; Handmade Party Banner 026,Cross-sell email with recommended products,False
+C000429,At Risk,142,10,1768.72,0.4077,Low,263.3,64.92328767123287,26.47,Festive Gift Box 200; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000029,Loyal,3,11,1691.5,0.5389,Low,197.92000000000002,48.80219178082193,26.3,Floral Candle Holder 127; Colourful Calendar 084,Regular newsletter with recommended products,False
+C000438,Low Value,21,4,348.36,0.5822,Low,181.22,44.684383561643834,26.02,Rustic Gift Box 129; Handmade Gift Wrap 113,Cross-sell email with recommended products,False
+C000089,At Risk,232,6,1404.16,0.6124,Medium,171.64,42.32219178082191,25.92,Floral Soft Toy 081; Rustic Calendar 054,Regular newsletter with recommended products,False
+C000420,At Risk,312,7,1319.55,0.6605,High,158.12,38.98849315068493,25.75,Handmade Gift Wrap 113; Floral Cutlery Set 102,Win-back email with discount coupon,False
+C000327,At Risk,333,7,1417.42,0.6466,Medium,161.12,39.72821917808219,25.69,Handmade Gift Wrap 113; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000110,Low Value,232,4,293.21,0.5332,Low,191.73,47.27589041095891,25.21,Minimal Photo Frame 157; Classic Candle Holder 179,Cross-sell email with recommended products,False
+C000190,Champions,75,14,1746.9199999999998,0.4845,Low,207.87,51.255616438356164,24.83,Minimal Photo Frame 157; Classic Wallet 158,Reward + ask for review or referral,False
+C000431,At Risk,170,11,1673.58,0.4653,Low,210.84,51.98794520547945,24.19,Festive Gift Box 200; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000041,At Risk,136,8,1602.54,0.606,Medium,161.25,39.76027397260274,24.09,Rustic Calendar 054; Festive Mug 181,Regular newsletter with recommended products,False
+C000025,At Risk,162,11,1448.66,0.5275,Low,185.15,45.653424657534245,24.08,Rustic Christmas Ornament 108; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000061,At Risk,115,9,2284.06,0.5211,Low,187.3,46.18356164383562,24.07,Minimal Candle Holder 116; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000470,At Risk,247,8,1365.12,0.526,Low,184.2,45.41917808219178,23.89,Elegant Scarf 107; Modern Scarf 199,Regular newsletter with recommended products,False
+C000035,Low Value,126,5,919.14,0.4379,Low,215.55,53.14931506849315,23.27,Festive Mug 050; Floral Cutlery Set 102,Cross-sell email with recommended products,False
+C000375,Low Value,275,6,1041.3300000000002,0.6058,Medium,151.07999999999998,37.25260273972602,22.57,Colourful Christmas Ornament 178; Floral Candle Holder 127,Cross-sell email with recommended products,False
+C000047,Loyal,16,9,972.21,0.5163,Low,176.20000000000002,43.446575342465756,22.43,Colourful Christmas Ornament 178; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000285,At Risk,282,12,1538.3500000000001,0.5473,Low,164.13,40.470410958904104,22.15,Colourful Party Banner 148; Minimal Candle Holder 116,Regular newsletter with recommended products,False
+C000269,Low Value,363,6,914.69,0.5633,Low,159.4,39.3041095890411,22.14,Colourful Christmas Ornament 178; Floral Candle Holder 127,Cross-sell email with recommended products,False
+C000074,At Risk,49,7,1495.8700000000001,0.5945,Medium,149.35000000000002,36.826027397260276,21.89,Handmade Vase 188; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000059,Champions,284,12,2121.33,0.3581,Low,244.24999999999997,60.22602739726027,21.57,Premium Greeting Card 177; Handmade Vase 188,Reward + ask for review or referral,False
+C000182,At Risk,155,10,1573.56,0.5167,Low,167.61,41.328493150684935,21.35,Festive Mug 114; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000082,At Risk,143,9,1522.6200000000001,0.5663,Low,150.84,37.193424657534244,21.06,Vintage Mini Game 094; Minimal Wallet 101,Regular newsletter with recommended products,False
+C000406,Champions,182,17,3263.46,0.6483,Medium,129.01000000000002,31.810684931506852,20.62,Handmade Gift Wrap 113; Floral Candle Holder 127,Loyalty reward / early access to new products,False
+C000440,Low Value,35,6,763.75,0.5245,Low,159.42000000000002,39.309041095890414,20.62,Handmade Gift Wrap 113; Minimal Mug 139,Cross-sell email with recommended products,False
+C000072,Champions,215,11,2491.18,0.6084,Medium,135.42,33.39123287671233,20.32,Festive Gift Box 200; Handmade Scarf 118,Loyalty reward / early access to new products,False
+C000114,Champions,249,12,3886.17,0.6952,High,114.65,28.26986301369863,19.65,Minimal Photo Frame 157; Rustic Gift Box 129,PRIORITY win-back: personal offer / call from account manager,False
+C000333,Loyal,17,7,1007.93,0.622,Medium,126.34,31.15232876712329,19.38,Handmade Scarf 118; Minimal Scarf 163,Loyalty reward / early access to new products,False
+C000060,At Risk,300,12,1597.94,0.5584,Low,140.34,34.604383561643836,19.32,Handmade Gift Wrap 113; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000384,At Risk,218,10,1590.24,0.5644,Low,134.94,33.27287671232877,18.78,Premium Greeting Card 177; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000144,At Risk,170,8,2397.21,0.59,Medium,127.28999999999999,31.38657534246575,18.52,Modern Scarf 199; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000063,Low Value,72,7,941.39,0.5461,Low,136.65,33.6945205479452,18.4,Classic Gift Box 075; Minimal Photo Frame 157,Cross-sell email with recommended products,False
+C000113,Loyal,14,8,1064.77,0.5987,Medium,124.36,30.664109589041097,18.36,Minimal Wallet 101; Classic Gift Box 075,Loyalty reward / early access to new products,False
+C000305,Low Value,91,5,1204.72,0.5248,Low,140.3,34.59452054794521,18.16,Modern LED Lights 145; Modern Scarf 199,Cross-sell email with recommended products,False
+C000088,Champions,137,16,1709.08,0.5368,Low,136.44,33.6427397260274,18.06,Colourful Christmas Ornament 178; Festive Gift Box 200,Reward + ask for review or referral,False
+C000140,At Risk,350,10,1268.97,0.5073,Low,141.76,34.95452054794521,17.73,Handmade Cushion 105; Handmade Cushion 039,Regular newsletter with recommended products,False
+C000475,Low Value,252,7,696.9,0.5738,Low,123.94,30.56054794520548,17.54,Colourful Tote Bag 092; Premium Calendar 103,Cross-sell email with recommended products,False
+C000115,Loyal,5,7,886.42,0.648,Medium,107.91000000000001,26.607945205479457,17.24,Handmade Scarf 118; Minimal Photo Frame 157,Loyalty reward / early access to new products,False
+C000053,Low Value,354,8,672.0600000000001,0.7401,High,92.74000000000001,22.867397260273975,16.92,Elegant Cutlery Set 014; Elegant Apron 140,Win-back email with discount coupon,False
+C000487,Loyal,7,13,4296.88,0.6278,Medium,108.12,26.659726027397262,16.74,Floral Soft Toy 081; Handmade Gift Wrap 113,Loyalty reward / early access to new products,False
+C000418,At Risk,197,10,1202.75,0.6364,Medium,105.17,25.932328767123284,16.5,Handmade Christmas Ornament 002; Modern LED Lights 030,Regular newsletter with recommended products,False
+C000149,Champions,56,13,2315.14,0.5129,Low,130.43,32.16082191780822,16.5,Modern Puzzle 064; Colourful Christmas Ornament 178,Reward + ask for review or referral,False
+C000117,At Risk,279,7,1043.49,0.6242,Medium,107.04,26.393424657534247,16.47,Floral Pen Set 083; Handmade Gift Box 080,Regular newsletter with recommended products,False
+C000097,Loyal,10,9,2031.77,0.6081,Medium,109.3,26.95068493150685,16.39,Handmade Calendar 033; Handmade Gift Wrap 113,Loyalty reward / early access to new products,False
+C000124,At Risk,306,8,1628.3700000000001,0.3964,Low,167.61,41.328493150684935,16.38,Elegant Soft Toy 146; Handmade Calendar 033,Regular newsletter with recommended products,False
+C000430,Low Value,76,6,898.53,0.5221,Low,125.1,30.846575342465755,16.1,Colourful Greeting Card 123; Elegant Gift Wrap 019,Cross-sell email with recommended products,False
+C000291,At Risk,193,10,891.86,0.431,Low,148.64,36.65095890410959,15.8,Handmade Gift Wrap 113; Colourful Apron 020,Regular newsletter with recommended products,False
+C000205,Champions,160,13,3000.39,0.6155,Medium,102.28,25.21972602739726,15.52,Colourful Christmas Ornament 178; Handmade Gift Wrap 113,Loyalty reward / early access to new products,False
+C000469,At Risk,328,9,1837.62,0.4612,Low,136.45,33.64520547945205,15.52,Colourful Christmas Ornament 178; Colourful Party Banner 148,Regular newsletter with recommended products,False
+C000386,Loyal,28,10,1861.6,0.5289,Low,118.50999999999999,29.221643835616437,15.46,Festive Gift Box 200; Handmade Vase 188,Regular newsletter with recommended products,False
+C000496,Champions,87,11,2101.99,0.4844,Low,129.38,31.901917808219174,15.45,Colourful Christmas Ornament 178; Vintage LED Lights 047,Reward + ask for review or referral,False
+C000203,At Risk,317,9,1055.91,0.7298,High,85.81,21.158630136986304,15.44,Handmade Gift Wrap 113; Modern Soft Toy 165,Win-back email with discount coupon,False
+C000460,Champions,63,10,2085.59,0.5033,Low,121.34,29.919452054794522,15.06,Floral Soft Toy 081; Handmade Scarf 118,Reward + ask for review or referral,False
+C000224,Loyal,2,13,1708.63,0.6462,Medium,89.22999999999999,22.001917808219176,14.22,Festive Gift Box 200; Colourful Gift Box 128,Loyalty reward / early access to new products,False
+C000234,Low Value,42,7,916.57,0.4733,Low,118.3,29.16986301369863,13.81,Handmade Scarf 118; Handmade Calendar 033,Cross-sell email with recommended products,False
+C000038,Low Value,216,5,430.45,0.6704,High,83.36,20.554520547945206,13.78,Colourful Christmas Ornament 178; Modern Soft Toy 165,Win-back email with discount coupon,False
+C000248,At Risk,131,6,1622.47,0.5404,Low,101.31,24.98054794520548,13.5,Minimal Photo Frame 157; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000404,Low Value,67,6,725.98,0.5774,Low,85.32,21.037808219178082,12.15,Classic Wallet 158; Handmade Scarf 118,Cross-sell email with recommended products,False
+C000319,Loyal,3,6,821.36,0.6651,High,73.12,18.029589041095893,11.99,Handmade Gift Wrap 113; Handmade Vase 188,PRIORITY win-back: personal offer / call from account manager,False
+C000472,Low Value,96,7,973.92,0.5271,Low,90.88,22.40876712328767,11.81,Handmade Scarf 118; Festive Mug 181,Cross-sell email with recommended products,False
+C000471,Low Value,290,5,115.81,0.7206,High,63.440000000000005,15.642739726027399,11.27,Handmade Christmas Ornament 002; Handmade Gift Box 080,Win-back email with discount coupon,False
+C000183,Low Value,274,4,280.63,0.5098,Low,83.96000000000001,20.702465753424658,10.55,Colourful Party Banner 148; Handmade Gift Wrap 113,Cross-sell email with recommended products,False
+C000249,Champions,46,13,2651.83,0.6263,Medium,67.55,16.656164383561645,10.43,Floral Party Banner 017; Floral Soft Toy 081,Loyalty reward / early access to new products,False
+C000330,Loyal,6,13,1395.57,0.6796,High,61.54,15.174246575342467,10.31,Handmade Gift Wrap 113; Floral Party Banner 017,PRIORITY win-back: personal offer / call from account manager,False
+C000111,Low Value,80,7,787.82,0.5484,Low,75.7,18.665753424657535,10.24,Colourful Calendar 084; Festive Mug 181,Cross-sell email with recommended products,False
+C000324,Low Value,307,5,654.57,0.5802,Low,68.26,16.83123287671233,9.77,Minimal Candle Holder 116; Festive Gift Box 200,Cross-sell email with recommended products,False
+C000043,Loyal,17,14,2280.92,0.5601,Low,69.51,17.13945205479452,9.6,Handmade Scarf 118; Modern LED Lights 030,Regular newsletter with recommended products,False
+C000244,Champions,298,12,2563.91,0.5194,Low,74.66,18.40931506849315,9.56,Handmade Vase 188; Floral Vase 051,Reward + ask for review or referral,False
+C000365,Loyal,24,10,1211.99,0.5835,Low,65.18,16.07178082191781,9.38,Festive Mug 114; Floral Candle Holder 127,Regular newsletter with recommended products,False
+C000262,At Risk,147,7,1081.8799999999999,0.6158,Medium,59.35,14.634246575342466,9.01,Handmade Party Banner 115; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000163,At Risk,116,8,1225.8600000000001,0.6461,Medium,56.52,13.936438356164384,9.0,Modern Scarf 041; Minimal Photo Frame 157,Regular newsletter with recommended products,False
+C000143,At Risk,134,11,1571.65,0.5471,Low,66.08,16.293698630136987,8.91,Colourful Calendar 084; Handmade Wall Art 142,Regular newsletter with recommended products,False
+C000498,At Risk,110,9,867.28,0.5601,Low,63.89,15.753698630136988,8.82,Festive Calendar 076; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000010,Champions,149,13,3454.34,0.5429,Low,63.94,15.766027397260272,8.56,Festive Gift Box 200; Rustic Scarf 111,Reward + ask for review or referral,False
+C000284,Loyal,15,8,1460.63,0.6135,Medium,53.27,13.135068493150685,8.06,Festive Calendar 093; Festive Gift Box 200,Loyalty reward / early access to new products,False
+C000021,At Risk,184,10,1261.3600000000001,0.5963,Medium,54.3,13.389041095890411,7.98,Classic Gift Box 075; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000046,Loyal,5,9,2205.9700000000003,0.5699,Low,56.6,13.956164383561644,7.95,Handmade Calendar 033; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000024,Low Value,264,7,811.98,0.4734,Low,64.45,15.891780821917807,7.52,Rustic Scarf 111; Minimal Scarf 149,Cross-sell email with recommended products,False
+C000033,Low Value,21,7,583.02,0.4881,Low,60.94,15.026301369863011,7.33,Floral Vase 051; Elegant Gift Wrap 019,Cross-sell email with recommended products,False
+C000267,Champions,253,12,3159.7,0.5195,Low,55.87,13.776164383561644,7.16,Vintage LED Lights 047; Minimal Candle Holder 116,Reward + ask for review or referral,False
+C000449,At Risk,242,12,1355.68,0.5785,Low,47.78,11.781369863013698,6.82,Festive Gift Box 200; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000055,At Risk,230,8,1803.49,0.4377,Low,61.68,15.208767123287672,6.66,Colourful Christmas Ornament 178; Bright Wall Art 059,Regular newsletter with recommended products,False
+C000137,Champions,229,12,2608.2400000000002,0.5551,Low,44.7,11.021917808219179,6.12,Minimal Photo Frame 157; Floral Soft Toy 081,Reward + ask for review or referral,False
+C000348,At Risk,101,7,1480.12,0.5774,Low,42.0,10.356164383561644,5.98,Handmade Vase 188; Handmade Scarf 118,Regular newsletter with recommended products,False
+C000048,Low Value,109,6,1169.88,0.5169,Low,46.79,11.537260273972604,5.96,Festive Gift Box 200; Colourful Christmas Ornament 178,Cross-sell email with recommended products,False
+C000051,Champions,160,10,2554.7,0.6574,High,35.76,8.817534246575342,5.8,Handmade Gift Wrap 113; Modern Soft Toy 165,PRIORITY win-back: personal offer / call from account manager,False
+C000079,Low Value,156,6,1161.0,0.5893,Medium,37.05,9.135616438356163,5.38,Festive Mug 050; Handmade Calendar 033,Cross-sell email with recommended products,False
+C000317,At Risk,36,7,1097.78,0.6118,Medium,32.46,8.003835616438357,4.9,Rustic Scarf 111; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000027,Champions,349,9,3538.8700000000003,0.7244,High,25.02,6.169315068493151,4.47,Floral Vase 004; Floral Soft Toy 081,PRIORITY win-back: personal offer / call from account manager,False
+C000086,Low Value,78,7,775.2,0.5888,Medium,26.84,6.618082191780822,3.9,Modern Scarf 041; Handmade Gift Wrap 113,Cross-sell email with recommended products,False
+C000436,Champions,159,11,3144.27,0.5549,Low,25.95,6.398630136986301,3.55,Colourful Christmas Ornament 178; Classic Storage Jar 134,Reward + ask for review or referral,False
+C000474,Champions,190,12,2242.72,0.5137,Low,27.74,6.84,3.51,Handmade Gift Wrap 113; Colourful Christmas Ornament 178,Reward + ask for review or referral,False
+C000301,Low Value,65,4,1048.8600000000001,0.5863,Medium,22.12,5.4542465753424665,3.2,Premium Gift Wrap 124; Handmade Cutlery Set 126,Cross-sell email with recommended products,False
+C000454,Champions,273,13,1993.6000000000001,0.4117,Low,30.81,7.5969863013698635,3.13,Handmade Gift Wrap 113; Festive Mug 114,Reward + ask for review or referral,False
+C000134,Champions,277,14,2421.25,0.3905,Low,22.87,5.639178082191782,2.2,Rustic Scarf 111; Minimal Candle Holder 116,Reward + ask for review or referral,False
+C000130,Low Value,31,2,110.86,0.6966,High,12.76,3.146301369863014,2.19,Modern Wall Art 036; Floral Keyring 034,Win-back email with discount coupon,False
+C000004,At Risk,61,9,1601.55,0.5232,Low,16.81,4.144931506849315,2.17,Floral Candle Holder 127; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000485,Low Value,48,5,389.14,0.5118,Low,16.26,4.009315068493151,2.05,Floral Party Banner 017; Minimal Scarf 149,Cross-sell email with recommended products,False
+C000206,Low Value,211,5,685.0300000000001,0.6184,Medium,9.0,2.219178082191781,1.37,Floral Soft Toy 081; Festive Mug 181,Cross-sell email with recommended products,False
+C000014,At Risk,201,13,1349.32,0.8149,High,6.08,1.4991780821917808,1.22,Handmade Gift Wrap 113; Handmade Cushion 039,Win-back email with discount coupon,False
+C000479,At Risk,335,7,1345.05,0.511,Low,9.71,2.394246575342466,1.22,Floral Candle Holder 127; Colourful Christmas Ornament 178,Regular newsletter with recommended products,False
+C000057,Loyal,23,10,2759.76,0.5637,Low,8.0,1.9726027397260273,1.11,Floral Soft Toy 081; Modern Soft Toy 165,Regular newsletter with recommended products,False
+C000094,At Risk,184,7,1577.8799999999999,0.6445,Medium,6.46,1.592876712328767,1.03,Minimal Wallet 101; Handmade Novelty Gift 167,Regular newsletter with recommended products,False
+C000309,Low Value,163,6,1018.97,0.5818,Low,6.11,1.5065753424657533,0.88,Minimal Photo Frame 157; Vintage Party Banner 063,Cross-sell email with recommended products,False
+C000080,At Risk,433,9,1886.97,0.4861,Low,0.0,0.0,0.0,Colourful Christmas Ornament 178; Handmade Party Banner 115,Regular newsletter with recommended products,False
+C000098,At Risk,737,7,1725.66,0.8033,High,0.0,0.0,0.0,Handmade Gift Wrap 113; Classic Wallet 158,Win-back email with discount coupon,False
+C000363,Low Value,1124,2,390.09,0.6316,Medium,0.0,0.0,0.0,Colourful Calendar 084; Festive Scarf 141,Cross-sell email with recommended products,False
+C000368,Champions,381,9,3856.33,0.6368,Medium,0.0,0.0,0.0,Handmade Gift Wrap 113; Festive Mug 181,Loyalty reward / early access to new products,False
+C000495,Low Value,505,6,883.65,0.4933,Low,0.0,0.0,0.0,Handmade Gift Wrap 113; Handmade Calendar 033,Cross-sell email with recommended products,False
+C000482,At Risk,708,7,3066.8500000000004,0.8233,High,0.0,0.0,0.0,Minimal Photo Frame 157; Modern LED Lights 030,Win-back email with discount coupon,False
+C000016,At Risk,372,6,1602.33,0.5473,Low,0.0,0.0,0.0,Classic Umbrella 156; Modern Scarf 041,Regular newsletter with recommended products,False
+C000379,At Risk,443,10,2502.2,0.726,High,0.0,0.0,0.0,Colourful Christmas Ornament 178; Modern Gift Box 197,Win-back email with discount coupon,False
+C000081,Low Value,503,6,852.03,0.5461,Low,0.0,0.0,0.0,Floral Party Banner 017; Minimal Scarf 149,Cross-sell email with recommended products,False
+C000099,At Risk,395,7,1959.3899999999999,0.537,Low,0.0,0.0,0.0,Handmade Scarf 118; Rustic Christmas Ornament 108,Regular newsletter with recommended products,False
+C000290,Champions,413,13,1905.69,0.4352,Low,0.0,0.0,0.0,Vintage Party Banner 063; Handmade Gift Wrap 113,Reward + ask for review or referral,False
+C000103,Low Value,388,7,887.48,0.4436,Low,0.0,0.0,0.0,Rustic Easter Decoration 078; Colourful Christmas Ornament 178,Cross-sell email with recommended products,False
+C000091,At Risk,597,6,1388.05,0.3924,Low,0.0,0.0,0.0,Colourful Christmas Ornament 178; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000042,At Risk,375,8,916.96,0.4279,Low,0.0,0.0,0.0,Festive Mug 114; Festive Tea Towel 190,Regular newsletter with recommended products,False
+C000235,Low Value,783,4,1181.84,0.4239,Low,0.0,0.0,0.0,Handmade Gift Wrap 113; Minimal Photo Frame 157,Cross-sell email with recommended products,False
+C000250,At Risk,369,7,1322.6200000000001,0.6419,Medium,0.0,0.0,0.0,Modern Gift Box 086; Vintage Gift Box 056,Regular newsletter with recommended products,False
+C000116,At Risk,469,6,1491.61,0.4686,Low,0.0,0.0,0.0,Festive Mug 050; Vintage Mini Game 094,Regular newsletter with recommended products,False
+C000428,At Risk,624,7,1003.16,0.6683,High,0.0,0.0,0.0,Colourful Mini Game 120; Vintage LED Lights 047,Win-back email with discount coupon,False
+C000246,Low Value,438,6,547.42,0.694,High,0.0,0.0,0.0,Festive Mug 181; Colourful Christmas Ornament 178,Win-back email with discount coupon,False
+C000275,Low Value,772,3,755.72,0.4691,Low,0.0,0.0,0.0,Handmade Gift Box 080; Bright Wall Art 059,Cross-sell email with recommended products,False
+C000276,Low Value,632,4,443.4,0.4386,Low,0.0,0.0,0.0,Vintage LED Lights 047; Minimal Candle Holder 116,Cross-sell email with recommended products,False
+C000280,At Risk,563,6,2137.54,0.445,Low,0.0,0.0,0.0,Floral Candle Holder 127; Festive Scarf 141,Regular newsletter with recommended products,False
+C000261,Low Value,454,3,1007.53,0.701,High,0.0,0.0,0.0,Modern Cutlery Set 135; Premium Tote Bag 119,Win-back email with discount coupon,False
+C000423,At Risk,414,7,1981.85,0.5154,Low,0.0,0.0,0.0,Rustic Scarf 111; Vintage LED Lights 047,Regular newsletter with recommended products,False
+C000411,At Risk,543,8,1803.73,0.5109,Low,0.0,0.0,0.0,Colourful Christmas Ornament 178; Handmade Party Banner 026,Regular newsletter with recommended products,False
+C000272,At Risk,475,9,1307.97,0.6145,Medium,0.0,0.0,0.0,Handmade Calendar 033; Modern Gift Box 086,Regular newsletter with recommended products,False
+C000223,At Risk,414,11,997.68,0.6886,High,0.0,0.0,0.0,Rustic Christmas Ornament 108; Colourful Christmas Ornament 178,Win-back email with discount coupon,False
+C000452,At Risk,402,9,2099.94,0.5219,Low,0.0,0.0,0.0,Floral Cutlery Set 102; Vintage Party Banner 063,Regular newsletter with recommended products,False
+C000441,Low Value,534,4,1000.62,0.5641,Low,0.0,0.0,0.0,Festive Cutlery Set 005; Classic Storage Jar 134,Cross-sell email with recommended products,False
+C000138,At Risk,466,12,1398.68,0.5718,Low,0.0,0.0,0.0,Colourful Calendar 084; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000231,At Risk,375,7,1862.0800000000002,0.6152,Medium,0.0,0.0,0.0,Handmade Scarf 118; Floral Soft Toy 081,Regular newsletter with recommended products,False
+C000451,Low Value,561,5,1042.14,0.5883,Medium,0.0,0.0,0.0,Colourful Apron 020; Vintage Party Banner 063,Cross-sell email with recommended products,False
+C000195,Low Value,390,6,692.8,0.7118,High,0.0,0.0,0.0,Modern Soft Toy 165; Colourful Calendar 084,Win-back email with discount coupon,False
+C000186,At Risk,428,8,1527.17,0.5183,Low,0.0,0.0,0.0,Colourful Calendar 084; Handmade Vase 188,Regular newsletter with recommended products,False
+C000150,At Risk,368,8,1904.26,0.5635,Low,0.0,0.0,0.0,Rustic Gift Box 129; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000174,At Risk,381,11,1532.45,0.4583,Low,0.0,0.0,0.0,Festive Mug 114; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000168,At Risk,369,9,2122.89,0.4449,Low,0.0,0.0,0.0,Colourful Christmas Ornament 178; Handmade Gift Wrap 113,Regular newsletter with recommended products,False
+C000198,At Risk,510,7,1346.22,0.6588,High,0.0,0.0,0.0,Floral Cutlery Set 102; Floral Party Banner 017,Win-back email with discount coupon,False
+C000188,At Risk,461,7,1271.77,0.5886,Medium,0.0,0.0,0.0,Rustic Easter Decoration 078; Festive Gift Box 200,Regular newsletter with recommended products,False
+C000463,At Risk,701,9,2496.27,0.8081,High,0.0,0.0,0.0,Handmade Vase 188; Handmade Novelty Gift 167,Win-back email with discount coupon,False
+C000154,At Risk,825,7,1059.79,0.6214,Medium,0.0,0.0,0.0,Minimal Candle Holder 116; Modern Cutlery Set 135,Regular newsletter with recommended products,False
+C000459,Champions,455,15,3072.02,0.6584,High,0.0,0.0,0.0,Minimal Photo Frame 157; Floral Soft Toy 081,PRIORITY win-back: personal offer / call from account manager,False

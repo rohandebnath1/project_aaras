@@ -1,0 +1,36 @@
+MANAGEMENT SUMMARY
+============================================================
+
+Customers analysed: 500
+Total revenue at risk (next 90 days): 34,939
+Contact list (budget = top 10%): 50 customers covering 9,820 (28%) of revenue at risk
+
+Customers per recommended action:
+action
+Regular newsletter with recommended products                     170
+Loyalty reward / early access to new products                     82
+Reward + ask for review or referral                               82
+Cross-sell email with recommended products                        66
+PRIORITY win-back: personal offer / call from account manager     59
+Win-back email with discount coupon                               41
+
+Top 5 customers to contact now:
+customer_id   segment  churn_probability  revenue_at_risk                                                        action
+    C000258 Champions             0.6637           356.92 PRIORITY win-back: personal offer / call from account manager
+    C000219 Champions             0.6188           352.82                 Loyalty reward / early access to new products
+    C000023 Champions             0.7688           338.44 PRIORITY win-back: personal offer / call from account manager
+    C000274 Champions             0.7162           337.69 PRIORITY win-back: personal offer / call from account manager
+    C000229 Champions             0.6813           279.16 PRIORITY win-back: personal offer / call from account manager
+
+Top 8 products to stock up on (by forecast revenue):
+product_id             product_name  forecast_units      trend  order_up_to_level
+    P00187 Classic Party Banner 187             6.2 Increasing                 16
+    P00184   Rustic Photo Frame 184             5.7 Increasing                 14
+    P00162        Colourful Mug 162             4.1 Increasing                  9
+    P00134  Classic Storage Jar 134             3.7 Increasing                  7
+    P00175    Elegant Gift Wrap 175             3.6 Increasing                  8
+    P00076     Festive Calendar 076             3.1 Increasing                  9
+    P00196      Floral Wall Art 196             3.5 Increasing                 17
+    P00088     Colourful Puzzle 088             7.3 Increasing                 24
+
+Products with rising demand: 119   falling demand: 63

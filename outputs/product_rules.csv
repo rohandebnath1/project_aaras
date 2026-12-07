@@ -1,0 +1,5 @@
+orders_together,support,confidence,lift,if_customer_buys,also_recommend
+5,0.001,0.1,8.693,Premium Scarf 195,Elegant Scarf 107
+5,0.001,0.0877,8.693,Elegant Scarf 107,Premium Scarf 195
+5,0.001,0.0943,7.5396,Premium Tote Bag 119,Floral Party Banner 017
+5,0.001,0.0806,7.5396,Floral Party Banner 017,Premium Tote Bag 119

@@ -1,0 +1,4 @@
+model,MAE_units,WAPE
+Naive (last 4 wks),3.265,1.338
+13-week average,2.832,1.161
+Gradient Boosting,2.685,1.1

@@ -1,0 +1,3 @@
+model,HitRate@10,customers_evaluated
+Most popular (baseline),0.116,216
+Item-based CF,0.12,216
